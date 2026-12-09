@@ -5,6 +5,8 @@
 
 **LearnPress** is also **a WordPress LMS** plugin for e-learning courses; especially, ideal for beginners wanting to launch their first course. **Fluent Support** integrates with **LearnPress** to display an overview of the **Course Purchase History** of any user, including the **Course Nam** e, **Graduation** **Progress** , **Enrollment** **Status** , and **Starting Date** on the **Ticket Entries** page after a user purchases.
 
+> **Pro feature:** LearnPress Integration is available in **Fluent Support Pro**.
+
 This article will guide you through integrating [**LearnPress**](https://thimpress.com/learnpress/) with **Fluent Support**.
 
 ## **LearnPress Purchase Information In Your Ticket** #

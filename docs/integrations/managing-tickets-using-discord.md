@@ -5,6 +5,8 @@
 
 **FluentSupport** can send notifications for your Tickets to Discord. This article will guide you through the whole process. 
 
+> **Pro feature:** Discord Integration is available in **Fluent Support Pro**.
+
 ## **Fluent Support Discord Settings** 
 
 Go to the **Global** **Settings** from the Fluent Support **Dashboard** and select **Notification** **Integrations** from the left sidebar to find the **Discord** option.

@@ -5,6 +5,8 @@
 
 **MemberPress** is a **WordPress** plugin for creating and managing membership sites, ideal for monetizing content or building a website community. Integrating it with **Fluent Support** displays an overview of the **Course Purchase History** of any **User** , including the **User** **Status** and **Course Name** with **Status** (recurring or not) on the **Ticket** **Entries** page.
 
+> **Pro feature:** MemberPress Integration is available in **Fluent Support Pro**.
+
 This article will guide you through integrating [**MemberPress**](https://memberpress.com/) with [**Fluent Support**](https://fluentsupport.com/).
 
 ## **MemberPress Purchase Information In Your Ticket** #

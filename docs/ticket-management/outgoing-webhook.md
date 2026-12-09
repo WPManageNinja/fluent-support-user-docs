@@ -2,6 +2,8 @@
 
 The **Outgoing Webhook** feature of Fluent Support allows sending data from Fluent Support to other external platforms through **Workflows**. This article will guide you through the whole process of doing it.
 
+> **Pro feature:** Outgoing Webhook is available in **Fluent Support Pro**.
+
 ## Outgoing Webhook 
 
 To learn how to send data using Outgoing Webhook, follow the steps with screenshots below —

@@ -2,6 +2,8 @@
 
 If your helpdesk receives a lot of file attachments, storing them directly on your WordPress site can quickly eat up your server space and slow down your website.
 
+> **Pro feature:** Amazon S3 storage is available in **Fluent Support Pro**.
+
 By connecting Amazon S3, you can securely store all those customer uploads and ticket attachments in the cloud. This guide will walk you through the entire process, step-by-step, making it easy to set up your cloud storage even if you aren't an AWS expert.
 
 We will tackle this in four simple phases: creating the storage space, creating a system user, getting your security keys, and finally, pasting those keys into FluentSupport.

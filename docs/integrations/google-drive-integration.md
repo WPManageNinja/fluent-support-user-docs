@@ -5,6 +5,8 @@
 
 Integrating **Google** **Drive** with the **Fluent Support** plugin allows the synchronization of files between the two platforms. This article will guide you through integrating **Google** **Drive** with **Fluent** **Support**.
 
+> **Pro feature:** Google Drive Integration is available in **Fluent Support Pro**.
+
 ## Google Drive Integration With Fluent Support 
 
 To integrate Fluent Support with Google Drive, follow the steps with screenshots below —

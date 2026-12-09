@@ -5,6 +5,8 @@
 
 **Dropbox** is a cloud storage platform that enables easy file storage, sharing, and seamless access and collaboration across multiple devices. Integrating it with **Fluent Support** allows automatic ticket attachment uploads, streamlining workflows. This article guides you through this integration process.
 
+> **Pro feature:** Dropbox Integration is available in **Fluent Support Pro**.
+
 ## Dropbox Integration With Fluent Support 
 
 To integrate Fluent Support with Dropbox, follow the steps with screenshots below —

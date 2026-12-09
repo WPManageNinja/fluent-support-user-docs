@@ -83,6 +83,8 @@ A ticket can only be created when the author has an email address and is an acti
 
 ## Creating Custom Ticket Fields for FluentCommunity Courses
 
+> **Pro feature:** Custom fields for FluentCommunity courses are available in **Fluent Support Pro**.
+
 This first step allows you to add a special field to your support portal, enabling customers to select their specific FluentCommunity course when submitting a ticket.
 
 ### Accessing Custom Ticket Fields
@@ -113,6 +115,8 @@ After that, click the green **Add** button at the bottom to save and create the 
 ![Saving the new FluentCommunity custom field](/images/integrations-channels/core-integrations/fluent-community-integration/custom-field-3-scaled-1.webp)
 
 ## Creating an Automation Workflow with the Custom Field
+
+> **Pro feature:** Workflows are available in **Fluent Support Pro**.
 
 With your new custom field, you can now create workflows to automate actions based on the course a customer selects.
 
@@ -147,6 +151,8 @@ For additional details regarding workflow functionalities, please refer to this 
 ![FluentCommunity workflow conditions and actions](/images/integrations-channels/core-integrations/fluent-community-integration/workflows-6-scaled-1.webp)
 
 ## FluentCommunity Widget in the Ticket Section
+
+> **Pro feature:** The FluentCommunity courses widget is available in **Fluent Support Pro**.
 
 Once integrated, a dedicated “Fluent Community Courses” widget will be visible to agents within the individual support ticket view.
 

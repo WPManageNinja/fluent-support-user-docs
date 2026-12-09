@@ -2,6 +2,8 @@
 
 FluentSupport allows you to manage your tickets using Telegram. You can see your New Tickets Notification in your Telegram groups or a person’s Inbox and can also reply from your Telegram inbox. This article will guide you through how to connect your Fluent Support with Telegram to manage your tickets in Telegram.
 
+> **Pro feature:** Telegram Integration is available in **Fluent Support Pro**.
+
 ## **Fluent Support Telegram Settings**
 
 To make your Telegram Integration running, you need to get the **Bot Token** and **Group Chat ID** from Telegram. To learn how to manage your tickets using Telegram, follow the guidelines accordingly.

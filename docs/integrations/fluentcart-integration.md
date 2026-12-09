@@ -28,6 +28,8 @@ This widget shows the customer’s Lifetime Value, purchase count, and a list of
 
 ## Create Custom Fields for FluentCart 
 
+> **Pro feature:** Custom fields are available in **Fluent Support Pro**.
+
 > [!Note]
 >To allow customers to select specific orders or products when submitting a ticket, you must **Create Custom Fields** in your **Fluent Support** site for **FluentCart**.
 
@@ -55,6 +57,8 @@ A successful confirmation message will appear. Now, you can edit or delete the *
 ![FluentCart custom ticket fields listed after saving](/images/integrations-channels/core-integrations/fluentcart-integration/custom-ticket-fields-06-scaled-1.webp)
 
 ## Workflow Trigger and Actions for FluentCart 
+
+> **Pro feature:** Workflows are available in **Fluent Support Pro**.
 
 You can create automatic workflows that trigger based on the FluentCart product or order selected in a custom field.
 

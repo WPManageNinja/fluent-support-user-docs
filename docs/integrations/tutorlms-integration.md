@@ -5,6 +5,8 @@
 
 **TutorLMS** is a great **WordPress** **LMS** free plugin, with all the necessary features to create, manage, and sell e-learning courses. **Fluent Support** integrates with **Tutor LMS** to display an overview of the **Course Purchase History** of any user, including the **Course Name** and **Enrollment Status** on the **Ticket Entries** page after a user purchases.
 
+> **Pro feature:** TutorLMS Integration is available in **Fluent Support Pro**.
+
 This article will guide you through integrating [**TutorLMS**](https://www.themeum.com/product/tutor-lms/) with **Fluent Support**.
 
 ## **Tutor LMS Purchase Information In Your Ticket** 

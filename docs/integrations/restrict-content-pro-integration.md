@@ -5,6 +5,8 @@
 
 **Restrict Content Pro** lets you create unlimited subscriptions, manage members, track payments, and more. **Fluent Support** integrates with **WishList Member** to display an overview of the **Membership** details of a user, including the **Membership Level,** **Membership Status,** and **Membership Activation Date** on the **Ticket Entries** page, who purchases this plugin.
 
+> **Pro feature:** Restrict Content Pro Integration is available in **Fluent Support Pro**.
+
 This article will guide you through integrating [**Restrict Content Pro**](https://restrictcontentpro.com/) with **Fluent Support**.
 
 ## **Restrict Connect Pro Purchase Information In Your Ticket** 

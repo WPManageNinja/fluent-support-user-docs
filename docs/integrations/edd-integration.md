@@ -5,6 +5,8 @@
 
 **Easy Digital Downloads (EDD)** is a platform for managing and selling digital products on WordPress. Fluent Support integrates with EDD to display a user’s purchase history—including **Product Name**, **Purchase Status**, and **Product Price—directly** on the **Ticket Entries** page.
 
+> **Pro feature:** EDD Integration is available in **Fluent Support Pro**.
+
 This article will guide you through integrating [**Easy Digital Downloads**](https://easydigitaldownloads.com/) with **Fluent Support**.
 
 ## EDD Integration With Fluent Support

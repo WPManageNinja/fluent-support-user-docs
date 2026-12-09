@@ -2,6 +2,8 @@
 
 FluentSupport allows you to manage your tickets using Slack. You can see your New Tickets notification in your Slack account and reply to your ticket from Slack. This article will guide you through how to connect your Fluent Support with **Slack** to manage your tickets in Slack. 
 
+> **Pro feature:** Slack Integration is available in **Fluent Support Pro**.
+
 ## Fluent Support Slack Settings
 
 To learn how to manage your Tickets using Slack, follow the steps with the screenshots below –

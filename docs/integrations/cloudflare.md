@@ -2,6 +2,8 @@
 
 This guide provides a detailed, step-by-step walkthrough to help you connect Cloudflare R2 to your FluentSupport system. Cloudflare R2 is an excellent choice for storing ticket attachments because it is fast, secure, and doesn't charge "egress fees," which are the costs usually associated with downloading your files.
 
+> **Pro feature:** Cloudflare R2 storage is available in **Fluent Support Pro**.
+
 Follow these three simple phases to get your storage running.
 
 > Using DigitalOcean Spaces, Wasabi, Backblaze B2 or MinIO instead? See [S3-Compatible Storage](/s3-compatible-storage).

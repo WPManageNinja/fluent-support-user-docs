@@ -5,6 +5,8 @@
 
 **Fluent Support** allows you to manage your tickets using **WhatsApp**. You can see your New Tickets notification in your **WhatsApp** account and reply to your ticket from this. This article will guide you in setting up **WhatsApp** integration with **FluentSupport**.
 
+> **Pro feature:** WhatsApp (Twilio) Integration is available in **Fluent Support Pro**.
+
 ## Fluent Support Twilio Settings 
 
 To learn how to manage your Tickets using Twilio (WhatsApp), follow the steps with the screenshots below –

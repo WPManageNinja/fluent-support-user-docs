@@ -2,6 +2,8 @@
 
 The **Incoming Webhook** feature of Fluent Support allows users to create tickets automatically from an external platform or server using a **FORM-type** request format. This article will guide you through the whole process of doing it.
 
+> **Pro feature:** Incoming Webhook is available in **Fluent Support Pro**.
+
 ## Get The Incoming Webhook Link
 
 From the **Fluent Support Dashboard** go to **Settings** , select **Incoming Webhook** from the left sidebar, and you will see a webhook link on that page. Now select **Business Box** and copy the **Webhook Link** to start using it.
