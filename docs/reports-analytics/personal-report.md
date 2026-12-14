@@ -27,6 +27,8 @@ Five cards summarise your workload for the selected range:
 * **Responses:** Your total response count.
 * **Open Tickets:** Tickets currently assigned to you that are still open.
 
+Click the **New**, **Closed** and **Open** counts to open the matching tickets.
+
 ## My Statistics
 
 A chart visualising your activity over time. Use the tabs in the top right of the card to switch between:
@@ -39,7 +41,7 @@ A chart visualising your activity over time. Use the tabs in the top right of th
 The panel on the right tracks your efficiency metrics:
 
 * **Interactions:** Distinct tickets you touched — one ticket counts once, however many replies you sent to it.
-* **Waiting Tickets:** How many of your tickets are currently waiting on your reply.
+* **Waiting Tickets:** How many of your tickets are currently waiting on your reply. Click the count to open those tickets.
 * **Average Waiting:** How long the average waiting customer has been waiting on you.
 * **Max Waiting:** The longest any single customer has been waiting on you.
 

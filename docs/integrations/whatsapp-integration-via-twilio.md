@@ -105,6 +105,9 @@ Make sure to include the **Country Code** when adding this number. Now you can r
 >[!Note]
 >To reply to any specific tickets directly from WhatsApp chat, you’ll have to type in **Ticket number** before the message. For example, to reply to ticket no. 33 you have to type **33** and then type your response.
 
+>[!Note]
+>To reply and close the ticket in one message, add **[close]** anywhere in your reply. Fluent Support removes the word before sending your response, then closes the ticket. If your message is only **[close]**, the ticket closes without a reply.
+
 
 ---
 

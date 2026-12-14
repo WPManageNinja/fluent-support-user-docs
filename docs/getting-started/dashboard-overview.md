@@ -27,6 +27,10 @@ At the top of the dashboard, you will find a set of counter cards that provide a
 * **Interactions:** Counts the total touch points or interactions made within tickets.
 * **Unassigned Tickets:** The number of tickets that are waiting to be assigned to an agent.
 
+Click any card to open the list of tickets behind that number. Each card also has an info tip that explains what the number counts.
+
+![Dashboard stat cards with an info tip](/images/getting-started/dasboard/dashboard-stat-cards.webp)
+
 ### Ticket Suggestions Widget
 
 On the right side, the section titled "**Here Are A Few Tickets You May Want To Take A Look At**" helps agents prioritize their workflow.
@@ -44,7 +48,7 @@ This intelligent widget highlights tickets that need attention based on waiting 
 
 ### Today's Active Tickets By Products
 
-If you have set up **Products** in Fluent Support, this widget categorizes your active tickets by product. This allows you to quickly see which products are generating the most support requests for the day.
+If you have set up **Products** in Fluent Support, this widget categorizes your active tickets by product. This allows you to quickly see which products are generating the most support requests for the day. Click a product tile to open that product's active tickets.
 
 ### Personal & Agent Widgets
 

@@ -90,6 +90,20 @@ If you turned on Fluent Support's **Enable Two-Factor Authentication**, the buil
 
 ![WordPress Membership setting with Anyone can register](/images/setup-configuration/customer-portal/customer-support-portal-setup/anyone-can-register.webp)
 
+#### Email verification before the portal opens
+
+Before a customer sees their tickets, Fluent Support checks that the email on their account is really theirs. This stops someone from registering with another person's email and reading that person's tickets.
+
+If the email isn't verified yet, the portal shows **Verify your email to open support** instead of the ticket list. The customer then:
+
+1. Clicks **Send verification email**.
+2. Opens the email and follows the link.
+
+Setting a new password from the link in that email also verifies the address. Once verified, the portal opens as usual.
+
+> [!WARNING]
+> Developers can turn this check off with the `fluent_support/require_email_verification` filter. Do this only if you are sure every new account is already email-verified. If your site logs people in right after signup without checking their email, anyone could read another customer's tickets.
+
 ### C. Disable Public Ticket Interaction 
 
 Enabling ‘**Disable Public Ticket Interaction’** allows only logged-in users to reply to tickets. If you uncheck the option, users can reply to tickets without logging in using a signed URL.
@@ -140,6 +154,32 @@ Enabling the ‘**Agent Feedback Rating’** option allows users to provide feed
 Enabling the ‘**Agent Time Rating’** option allows agents to set the amount of time a user needs to complete a ticket.
 
 ![Agent Time Tracking option](/images/setup-configuration/customer-portal/customer-support-portal-setup/customer-registartion-file-u.webp)
+
+### M. Remove location and camera data from uploaded images
+
+Photos often carry hidden details, such as the GPS location where they were taken and the camera used. Turn on the **‘Remove location and camera data from uploaded images’** option to strip this data (EXIF, XMP and IPTC) automatically.
+
+It applies to images:
+
+* uploaded to tickets,
+* received by email, and
+* used as profile pictures.
+
+This option is on by default. Turn it off if you need to keep the original image data.
+
+![Remove location and camera data from uploaded images option](/images/setup-configuration/customer-portal/customer-support-portal-setup/remove-image-metadata.webp)
+
+> [!NOTE]
+> Files attached through a form plugin keep their metadata.
+
+### N. Date and Time Format
+
+The **‘Date and Time Format’** option sets how dates and times appear for your agents and customers in the admin app, reports and the Customer Portal. Choose one:
+
+* **WordPress:** Uses the language, date format and time format from **Settings** > **General** in WordPress. Reports also start the week on the day you set there.
+* **Fluent Support:** Uses Fluent Support's own built-in format.
+
+![Date and Time Format option](/images/setup-configuration/customer-portal/customer-support-portal-setup/date-and-time-format.webp)
 
 Always press **Save Settings** after finishing all the customization in your **Global Settings** to save it. Otherwise, changes will not appear in your Customer Portal.
 
