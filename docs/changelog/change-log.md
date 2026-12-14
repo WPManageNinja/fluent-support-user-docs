@@ -2,6 +2,37 @@
 
 Stay updated with the latest improvements, new features, bug fixes, and performance enhancements in Fluent Support.
 
+## Fluent Support v2.5.2
+
+*Released on Dec 10, 2026*
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Added a Date and Time Format setting, so the admin app and reports use your WordPress date format, language and week start
+• Added dashboard summary and product tiles that open their ticket lists, with an info tip on each tile
+• Added Personal Reports and My Performance counts (New, Closed, Open, Waiting) that open the matching tickets
+• Added a Product filter on the Saved Replies page
+• Added a verified email requirement before the Customer Portal opens (turn off with the fluent_support/require_email_verification filter)
+• Added a setting to turn off image metadata stripping
+```
+
+```markdown [🚀 Improvements]
+• Customer Portal dates use one language and follow the site date format
+• Admin tooltips wrap and stay inside the screen
+```
+
+```markdown [🐞 Bug fixes]
+• Fixed the Personal Reports crash and the Ticket Overview layout on narrow screens
+• Fixed the "Cannot declare class Parsedown" warning when another plugin loads Parsedown
+• Fixed emails that repeat an open ticket's body being dropped by email piping (Pro)
+• Fixed Discord and Slack notifications to show customer text as typed and stay within platform limits (Pro)
+• Fixed WhatsApp replies containing [close] so they now close the ticket (Pro)
+• Improved security through ongoing audits and hardening
+```
+
+:::
+
 ## Fluent Support v2.5.1
 
 *Released on Nov 20, 2026*
