@@ -156,6 +156,10 @@ Click **Save Settings**.
 
 ![Slack Integration Settings](/images/integrations-channels/messaging-apps/managing-tickets-using-slack/slack-notification-settings-save.webp)
 
+::: info
+After you save, the bot token or signing secret shows as `********` on this page. This keeps it private from other people who can open your settings. You can change other options and save again without re-entering it. To replace it, clear the field, enter the new value and save.
+:::
+
 ### Signing Secret (Optional)
 
 The **Slack Signing Secret** adds an extra layer of security. When it is set, Fluent Support checks that every incoming reply really comes from your Slack app, using HMAC-SHA256 verification.

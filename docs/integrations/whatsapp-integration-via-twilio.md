@@ -72,6 +72,10 @@ Once you are done, do not forget to click the **Save Settings** button.
 
 ![Twilio Integration Settings](/images/integrations-channels/messaging-apps/managing-tickets-using-whatsapp/twilio-integration-settings-1.webp)
 
+::: info
+After you save, the Auth Token shows as `********` on this page. This keeps it private from other people who can open your settings. You can change other options and save again without re-entering it. To replace it, clear the field, enter the new value and save.
+:::
+
 **A brief explanation of other options mentioned above –**
 
   * **Notification Events:** Using this option, choose for which instances you want to be notified through Twilio. The available notification events are – **Ticket Created** , **Ticket Closed** , **Replied by Customer** , and **Ticket** **Assigned** **To** **Agent**.  

@@ -40,6 +40,10 @@ Now **Paste** the **Webhook URL** in your Fluent Support and click on the **Save
 
 ![Save Discord Settings](/images/integrations-channels/messaging-apps/managing-tickets-using-discord/discord-notification-settings-save-scaled-1.webp)
 
+::: info
+After you save, the webhook URL shows as `********` on this page. This keeps it private from other people who can open your settings. You can change other options and save again without re-entering it. To replace it, clear the field, enter the new value and save.
+:::
+
 ## **Ticket Notification View in Discord** 
 
 In your Discord app, you will see your Ticket Notification like this.
