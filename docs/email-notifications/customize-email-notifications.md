@@ -39,6 +39,26 @@ To set up an agent's signature text, see [Adding Support Staff Agents](/adding-s
 
 ![Setup agent signature](/images/email-notifications/managing-email-notifications/shortcode-agent-signature-4.webp)
 
+## Agent Smartcodes
+
+You can use these agent smartcodes in your email templates:
+
+| Smartcode | What it shows |
+|---|---|
+| <code v-pre>{{agent.first_name}}</code> | First name |
+| <code v-pre>{{agent.last_name}}</code> | Last name |
+| <code v-pre>{{agent.full_name}}</code> | Full name |
+| <code v-pre>{{agent.email}}</code> | Email address |
+| <code v-pre>{{agent.title}}</code> | Title |
+| <code v-pre>{{agent.photo}}</code> | Link to the agent's photo |
+| <code v-pre>{{agent.signature}}</code> | Signature, if it is enabled for the agent |
+
+To show a default text when a value is missing, add it after a `|`. For example, <code v-pre>{{agent.first_name|there}}</code> shows "there" when the ticket has no assigned agent. The signature smartcode has no default text; it stays empty.
+
+::: warning
+From **version 2.5.3**, no other agent field is shown in emails. If your template uses one, such as the agent's address or note, that spot shows its default text or stays empty.
+:::
+
 ## Sender Name
 
 Agent replies use the **From Name** chosen in the business inbox's **Inbox Settings** (inbox name, replying agent's name, or custom). Automatic emails always use the inbox name. See [Web & Email-Based Settings in Business Inbox](/web-and-email-settings-in-business-inbox) for details.

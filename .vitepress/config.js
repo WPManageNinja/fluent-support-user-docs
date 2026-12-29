@@ -165,6 +165,7 @@ export default defineConfig({
               { text: 'Create for Customers', link: '/creating-ticket-on-behalf-of-customer' },
               { text: 'Saved Replies', link: '/templated-saved-replies' },
               { text: 'Scheduled Replies', link: '/scheduled-replies' },
+              { text: 'Reply as Another Agent', link: '/reply-as-another-agent' },
               { text: 'Internal Notes', link: '/internal-notes' },
               { text: 'Internal Notifications', link: '/internal-notifications' },
               { text: 'Custom Tags', link: '/ticket-tags-custom-tags' },

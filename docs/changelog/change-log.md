@@ -2,6 +2,40 @@
 
 Stay updated with the latest improvements, new features, bug fixes, and performance enhancements in Fluent Support.
 
+## Fluent Support v2.5.3
+
+*Released on Dec 29, 2026*
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Added reply as another agent, also through MCP, with a new permission. Your team still sees who sent it
+```
+
+```markdown [🚀 Improvements]
+• Freshdesk migration handles failed tickets and rate limits, and imports all replies and images
+• Ticket activity always names who did it, and new activity shows without a reload
+• Only agents with Manage Overall Settings can add, edit or delete Agent Groups
+• Slack, Telegram, Discord and Twilio credentials are masked on the settings screen (Pro)
+```
+
+```markdown [🐞 Bug fixes]
+• Fixed tickets being created with a priority you do not offer
+• Fixed creating a ticket when the agent has no access to the default inbox
+• Fixed customer reply emails printing raw smartcodes on unassigned tickets
+• Fixed a refused Telegram save replacing your working settings (Pro)
+• Fixed form submissions with an upload URL failing when Fluent Forms Pro is not active
+• Hardened several areas through ongoing audits
+```
+
+:::
+
+::: warning Check these after you update
+* **Incoming Webhook (Pro):** It now accepts only the fields listed on its settings screen, plus attachments. The response returns only the type, message and IDs. See [Accepted Fields](/incoming-webhook#accepted-fields).
+* **Agent smartcodes in emails:** They now show only the agent's name, email, title, photo and signature. See [Agent Smartcodes](/customize-email-notifications#agent-smartcodes).
+* **Agent Groups:** Only agents with the **Manage Overall Settings** permission can add, edit or delete groups. See [Agent Groups](/agent-group).
+:::
+
 ## Fluent Support v2.5.2
 
 *Released on Dec 10, 2026*

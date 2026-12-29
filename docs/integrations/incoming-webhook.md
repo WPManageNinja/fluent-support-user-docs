@@ -29,6 +29,39 @@ Here, you can see a **ticket** is **created** **automatically** in Fluent Suppor
 
 ![Automatically created ticket](/images/integrations-channels/core-integrations/incoming-webhook/ticket-created-in-fluent-support-1.webp)
 
+### Accepted Fields
+
+The webhook accepts only the fields below. You can also find them under **Fillable Fields** on the **Incoming Webhook** settings page.
+
+| Field | Field Key |
+|---|---|
+| Ticket Title (required) | `title` |
+| Ticket Content (required) | `content` |
+| Ticket Priority | `priority` |
+| Customer Email (required) | `sender[email]` |
+| Customer First Name | `sender[first_name]` |
+| Customer Last Name | `sender[last_name]` |
+| Customer Title | `sender[title]` |
+| Customer Address Line 1 | `sender[address_line_1]` |
+| Customer Address Line 2 | `sender[address_line_2]` |
+| Customer City | `sender[city]` |
+| Customer State | `sender[state]` |
+| Customer Zip | `sender[zip]` |
+| Customer Country | `sender[country]` |
+| Ticket Custom Field | `custom_fields[custom_field_slug]` |
+
+Attachments (`attachments`) are accepted too. Any other field is ignored, including CC addresses and extra `sender` fields.
+
+If you send a priority that your site does not offer, the ticket is saved with the **normal** priority.
+
+### Webhook Response
+
+When the request succeeds, the response returns only the `type`, the `message`, and the IDs (`ticket_id` and `response_id`), where they apply. It does not include customer or ticket details.
+
+::: warning
+This changed in **version 2.5.3**. Earlier versions accepted extra fields and returned the full ticket and customer details. If your integration sends other fields or reads customer details from the response, update it before you update Fluent Support Pro.
+:::
+
 ## How To Reply Ticket Using Incoming Webhook
 
 Customers can also reply to a ticket using the incoming webhook. However, some mandatory things are required to reply to a ticket.  

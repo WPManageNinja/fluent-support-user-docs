@@ -136,7 +136,7 @@ Once connected, your AI assistant gets access to **22 Fluent Support tools**, pl
 
 ### Communication Tools
 
-- **Reply to a ticket** (`fluent-support-reply-to-ticket`): Send a response to the customer as your agent account. The AI can attach files, save the reply as a draft for a person to review, or send a short holding reply (such as "I've passed this to our billing team") that keeps the ticket waiting on your team. Replying to a closed ticket reopens it.
+- **Reply to a ticket** (`fluent-support-reply-to-ticket`): Send a response to the customer as your agent account. The AI can attach files, save the reply as a draft for a person to review, or send a short holding reply (such as "I've passed this to our billing team") that keeps the ticket waiting on your team. Replying to a closed ticket reopens it. The AI can also [reply as another agent](#reply-as-another-agent).
 - **Add an internal note** (`fluent-support-add-internal-note`): Leave a private note that only your team can see. The AI can @mention a teammate to notify them, and attach files.
 - **Update a draft or note** (`fluent-support-update-response`): Edit the text of a draft reply or internal note the AI wrote. Nothing is sent.
 - **Delete a draft or note** (`fluent-support-delete-response`): Remove a draft reply or internal note the AI wrote. Sent replies cannot be deleted.
@@ -175,6 +175,19 @@ You can ask the AI to send the same reply to many tickets at once, for example *
 - The AI gets a result for each ticket (replied, drafted, duplicate, or the error), so it can tell you exactly what happened.
 
 A single bulk action can include up to 50 tickets. For more, the AI splits the work into several requests.
+
+### Reply as Another Agent
+
+You can ask the AI to send a reply in a teammate's name, for example *"Reply to ticket #142 as Jane and tell the customer the refund is on its way."* The customer sees only Jane. Your team sees that you sent it.
+
+The same rules apply as in the ticket view:
+
+- Your account needs the **Reply as Another Agent**, **Manage Others Tickets** and **Assign Agents** permissions.
+- The teammate must be able to reply on that ticket.
+- Drafts and bulk replies cannot be sent as another agent.
+- If the reply is not allowed, nothing is sent. The AI gets an error and does not send it in your name instead.
+
+See [Reply as Another Agent](/reply-as-another-agent) for the full guide.
 
 ### No Duplicate Replies
 
