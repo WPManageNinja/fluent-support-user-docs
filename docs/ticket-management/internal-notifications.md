@@ -62,6 +62,8 @@ The **Mentions** tab shows notifications whenever an agent is mentioned in a tic
 
 The **Ticket Activity** tab shows updates such as ticket assignments, customer replies, ticket closing, and reopening events.
 
+You also get a "replied as you" notification when a teammate sends a reply in your name. This one has no setting of its own, so it is sent whenever Internal Notifications are on. See [Reply as Another Agent](/reply-as-another-agent).
+
 ### Automation Triggers
 
 The **Automation Triggers** tab shows notifications related to **workflow activity** — for example, when an automation runs on a ticket assigned to the agent.

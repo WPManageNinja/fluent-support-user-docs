@@ -31,6 +31,7 @@ Once you are done, hit the **Update** button to save all changes.
   * **Split Tickets:** Gives the permission to split the tickets.
   * **Draft Reply:** Using this permission, agents can keep their replies as draft.
   * **Approved Draft Reply:** This permission allows agents to approve other agents’ draft replies.
+  * **Reply as Another Agent:** This allows the agent to send a reply in a teammate's name. The customer sees the teammate, and your team sees who sent it. It needs both **Manage Others Tickets** and **Assign Agents**; without them, it is turned off when you click **Update**. See [Reply as Another Agent](/reply-as-another-agent).
   * **View Tickets (Read Only):** This allows the agent to view the contents of tickets without having the ability to reply, edit, or modify them.
 
 ### Workflow Permissions 
@@ -42,7 +43,7 @@ Once you are done, hit the **Update** button to save all changes.
 ### Settings 
 
   * **Manage Overall Settings:** The agent can access and make changes in the Business and global settings.
-  * **Access Private Data (Customers, Agents):** The agent can access all the customer and other agent data that are stored in Fluent Support. 
+  * **Access Private Data (Customers, Agents):** The agent can access all the customer and other agent data that are stored in Fluent Support. The agent can also view [Agent Groups](/agent-group), but needs **Manage Overall Settings** as well to add, edit or delete them.
 
 ## Reporting 
 

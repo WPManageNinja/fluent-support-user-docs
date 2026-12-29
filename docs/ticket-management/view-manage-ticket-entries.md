@@ -109,6 +109,7 @@ At the top of the conversation you will see a reply bar that reads **Reply to** 
 * **Send as Informational Reply:** Use this to provide updates without changing the ticket's "Waiting" status.
 * **Reply and Close Ticket:** A single action to send your response and immediately resolve the ticket.
 * **Schedule reply** (Pro): Send your reply later at a date and time you pick. Learn more in [Scheduled Replies](/scheduled-replies).
+* **Reply as…**: Send your reply in a teammate's name. You find it under the arrow next to the **Reply** button, if you have the permission. Learn more in [Reply as Another Agent](/reply-as-another-agent).
 
 ![The reply editor open on a ticket, with Cancel Reply, Notes, the business inbox, the product and the AI assistant button highlighted](/images/ticket-management/daily-operations/view-manage-ticket-entries/ticket-management-3.webp)
 

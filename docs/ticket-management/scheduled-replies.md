@@ -23,6 +23,8 @@ Times use **UTC**, a world standard time that can differ from your own. Your loc
 
 Choose a time at least one minute from now, and make sure your reply is not empty.
 
+A scheduled reply is always sent in your own name. **Schedule reply…** is disabled while you [reply as another agent](/reply-as-another-agent).
+
 ## Manage a Scheduled Reply
 
 A scheduled reply appears as a card on the ticket, showing when it sends. The ticket list also shows a **Reply scheduled** badge.
