@@ -80,8 +80,6 @@ Once you are done, do not forget to click the **Save Settings** button.
 
   * **Enable Reply From WhatsApp (Agent can directly reply from Telegram):** You can also enable this option so that your support agents can directly reply from WhatsApp. To **enable this** you need to **copy the provided URL** and paste it to **When a message comes in** field under the **Sandbox Settings** tab in Twilio.  
 
-  * **Fallback Agent for reply from WhatsApp message:** Using this option, you can select a specific fallback agent from the dropdown list for replies from WhatsApp messages.
-
 ## Reply Tickets From WhatsApp #
 
 To reply to any tickets direcly from WhatsApp, follow the steps with screenshots below –
@@ -98,12 +96,12 @@ Now, again go back to **Settings** from **Fluent Support** **Dashboard** and ope
 
 Scroll down to **Twilio Integration** and paste the **WhatsApp Number** you copied before. Then, hit the **Update** button.
 
-Make sure to include the **Country Code** when adding this number. Now you can receive ticket notifications on the Twilio chat in WhatsApp and submit responses by replying to the ticket notifications.
+Make sure to include the **Country Code** when adding this number. Only agents with their WhatsApp number saved here can reply from WhatsApp. Messages from any other number are ignored. Now you can receive ticket notifications on the Twilio chat in WhatsApp and submit responses by replying to the ticket notifications.
 
 ![WhatsApp number field](/images/integrations-channels/messaging-apps/managing-tickets-using-whatsapp/managing-tickets-using-whatsapp:whatsapp-number-field-inside-twilio-integration-3.webp)
 
 >[!Note]
->To reply to any specific tickets directly from WhatsApp chat, you’ll have to type in **Ticket number** before the message. For example, to reply to ticket no. 33 you have to type **33** and then type your response.
+>To reply to a ticket from WhatsApp, start your message with the ticket ID between double hash signs. For example, to reply to ticket 33, type `##33##` and then your response. The ticket ID is the number after `#` in the notification.
 
 >[!Note]
 >To reply and close the ticket in one message, add **[close]** anywhere in your reply. Fluent Support removes the word before sending your response, then closes the ticket. If your message is only **[close]**, the ticket closes without a reply.

@@ -34,6 +34,12 @@ Make sure that:
 * **Application Passwords** are available on the support site. Some security plugins turn them off.
 * You are logged in as a **site administrator** on the support site. Only an administrator can connect or disconnect Remote Portal.
 
+## Before You Connect: Confirm Customer Emails
+
+Remote Portal finds a customer's tickets by the email address on their main site account. Your main site must confirm that address when someone registers and when they change it.
+
+Some registration forms, including WooCommerce's, don't do this by default. If yours doesn't, turn on email confirmation before you connect. Otherwise, someone could register with a customer's email and see that customer's tickets.
+
 ## Step 1: Turn On Remote Portal
 
 On the **support site**, go to **Fluent Support > Settings > Remote Portal** and switch on **Enabled**.
