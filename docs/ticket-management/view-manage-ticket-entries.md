@@ -117,6 +117,8 @@ At the top of the conversation you will see a reply bar that reads **Reply to** 
 
 Click **Add Image** above the editor and pick one or more JPG, PNG, GIF or WebP images from your computer. You can also paste an image straight into the text. The button is there when you create a ticket, reply, write a note, edit a message or split a ticket.
 
+![The reply editor with the Add Image button above it and an image placed in the message](/images/ticket-management/daily-operations/view-manage-ticket-entries/add-image-button.webp)
+
 Images are saved with the ticket, not in your WordPress Media Library. To send any other type of file, use **Add Attachment** below the editor.
 
 ### Ticket Action Buttons
