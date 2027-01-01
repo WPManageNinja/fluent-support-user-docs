@@ -2,6 +2,66 @@
 
 Stay updated with the latest improvements, new features, bug fixes, and performance enhancements in Fluent Support.
 
+## Fluent Support v2.5.3
+
+*Released on Jan 1, 2027*
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Added replying as another agent, also through MCP, with a new permission. Your team still sees who sent it
+• Added an Add Image button in ticket editors. Images are saved with the ticket, not in the public Media Library
+• Added a check in File Storage Settings for whether your web server blocks direct access to ticket files. It recommends an nginx rule when it does not
+• Added a setting for the largest email attachment. The ticket names each file that was not saved (Pro)
+• Added the WP-CLI command wp fluent_support secure_files, which gives old email attachments names nobody can guess
+```
+
+```markdown [🚀 Improvements]
+• Images in messages customers see load straight from the web server when it allows that. Images in internal notes and all attachments still open only through the access check
+• Freshdesk migration handles failed tickets and rate limits, and imports all replies and images
+• Ticket activity always names who did it, and new activity shows without a reload
+• Only agents with Manage Overall Settings can add, edit or delete Agent Groups
+• Slack, Telegram, Discord and Twilio credentials are masked on the settings screen (Pro)
+• Incoming Webhook ignores Cc and extra sender fields, and no longer returns customer details (Pro)
+• Agents reply from WhatsApp only with the number saved on their profile. The fallback agent setting is removed (Pro)
+• Attachments open in the browser only when they are images, PDF, text, audio or video. Other files download
+• The ticket link smartcode gives the normal ticket link in agent and workflow replies. Email templates keep the direct link
+• REST API requests that create or split a ticket, or change its customer, by customer ID need access to that customer
+• REST API requests that create or split a ticket ignore fields the plugin sets itself, such as ticket number and status
+• Merging tickets through MCP needs the same permissions as on the ticket screen
+• Added tooltips that explain what the Manage Workflows and Manage Overall Settings permissions include
+• Safer handling of the reCAPTCHA keys on the login page
+• Ticket lists in MCP and on the inbox screen show email addresses only to agents who can access private data
+• Private customer fields, such as the internal note, stay empty as smartcodes in agent replies. Email templates keep them
+• Cc addresses on a draft reply join the ticket when the draft is sent
+• Customer Portal search and sorting use only the ticket fields the customer can see
+• Agents can save only the listed choices of a custom field (Pro)
+• FluentCRM sync fills only the empty fields of a contact that already exists
+• The WordPress personal data export leaves out your team's priority and tags, files that were never sent and tickets hidden from the customer
+• With signed ticket links turned off, ticket links in old emails always open the Customer Portal
+```
+
+```markdown [🐞 Bug fixes]
+• Fixed images that could stop loading when pasted while editing a reply, or into a draft or bulk reply
+• Fixed pasted images being deleted from a saved reply draft after 2 hours
+• Fixed an image copied into another message being lost when the first message was deleted
+• Fixed the Split Ticket form showing the text of the message split before
+• Fixed tickets being created with a priority you do not offer
+• Fixed creating a ticket when the agent has no access to the default inbox
+• Fixed customer reply emails printing raw smartcodes on unassigned tickets
+• Fixed a refused Telegram save replacing your working settings (Pro)
+• Fixed form submissions with an upload URL failing when Fluent Forms Pro was not active
+• Fixed Telegram replies going to the wrong ticket when the customer's text contained a # number (Pro)
+• Fixed draft FluentCommunity courses being listed in the course custom field (Pro)
+• Fixed the AI activity log showing the wrong agent
+• Fixed the page not reloading after login or signup when the redirect address was the same page with a #
+• Fixed login returning to the login page when the next page was slow to open
+• Fixed login with an email code opening the portal instead of the redirect address set on the login form
+• General hardening through ongoing audits
+```
+
+:::
+
 ## Fluent Support v2.5.2
 
 *Released on Dec 10, 2026*

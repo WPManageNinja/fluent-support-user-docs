@@ -37,7 +37,7 @@ Click **Save Settings** when you are done.
 The sync runs each time Fluent Support creates a **new customer**, for example when someone submits their first ticket.
 
 * **New email address:** A FluentCRM contact is created with the customer's name and address details, using the default status you chose. If the status is **Pending**, a double opt-in email is sent.
-* **Email already exists in FluentCRM:** The existing contact's name and address details are updated. Their email address and subscription status are not changed, so nobody is re-subscribed.
+* **Email already exists in FluentCRM:** Only the contact's empty fields are filled, such as missing address details. The name is added only when the contact has no first or last name. Their email address and subscription status are not changed, so nobody is re-subscribed.
 * **List and tags:** The list and tags you selected are added to the contact in both cases.
 
 >[!Note]

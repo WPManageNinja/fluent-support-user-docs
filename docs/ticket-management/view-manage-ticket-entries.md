@@ -97,20 +97,29 @@ The view switcher and the position control appear when you open a ticket from th
 
 At the top of the conversation you will see a reply bar that reads **Reply to** followed by the customer's name. Click it to open the reply editor. While the editor is open, the bar changes to **Cancel Reply** and **Notes**.
 
-* **Reply:** Opens the text editor to respond to the customer. You can format text (bold, italic), add links, and use the **Add media** button to upload files. **Cancel Reply** closes the editor again.
+* **Reply:** Opens the text editor to respond to the customer. You can format text (bold, italic), add links, and use the **Add Image** button to [put images in your message](#add-images-to-a-message). **Cancel Reply** closes the editor again.
 * **Note:** Switches the editor to an internal note that only your team can see. This is ideal for team collaboration and private context. Learn more in [Internal Notes](/internal-notes).
 * **Business Inbox:** Shows the business inbox associated with the ticket and lets you move the ticket to a different one.
 * **Product/Service:** Displays the specific product or service the customer is inquiring about.
 * **AI Assistant:** The dark button at the end of the bar provides options to summarize long conversations and analyze customer satisfaction.
 * **Ask AI:** Use artificial intelligence to draft responses based on the ticket context.
-* **Apply Cc:** Adds a CC field to your reply so you can copy other people in on the email. Click **Discard Cc** to remove it.
+* **Apply Cc:** Adds a CC field to your reply so you can copy other people in on the email. It shows only on tickets that came in by email. Click **Discard Cc** to remove it. If you save the reply as a draft, the Cc addresses join the ticket when the draft is sent.
 * **Templates:** Insert pre-written responses (Saved Replies) to common questions.
-* **Smart Codes:** Insert dynamic data, such as the customer's name or ticket ID, directly into your reply.
+* **Smart Codes:** Insert dynamic data, such as the customer's name or ticket ID, directly into your reply. In your replies, private customer fields such as the internal note stay empty, and the ticket link is the normal one. Email templates keep both the private fields and the direct link.
 * **Send as Informational Reply:** Use this to provide updates without changing the ticket's "Waiting" status.
 * **Reply and Close Ticket:** A single action to send your response and immediately resolve the ticket.
 * **Schedule reply** (Pro): Send your reply later at a date and time you pick. Learn more in [Scheduled Replies](/scheduled-replies).
+* **Reply as…:** Send your reply in a teammate's name. See [Reply as Another Agent](#reply-as-another-agent).
 
 ![The reply editor open on a ticket, with Cancel Reply, Notes, the business inbox, the product and the AI assistant button highlighted](/images/ticket-management/daily-operations/view-manage-ticket-entries/ticket-management-3.webp)
+
+### Add Images to a Message
+
+Click **Add Image** above the editor and pick one or more JPG, PNG, GIF or WebP images from your computer. You can also paste an image straight into the text. The button is there when you create a ticket, reply, write a note, edit a message or split a ticket.
+
+![The reply editor with the Add Image button above it and an image placed in the message](/images/ticket-management/daily-operations/view-manage-ticket-entries/add-image-button.webp)
+
+Images are saved with the ticket, not in your WordPress Media Library. To send any other type of file, use **Add Attachment** below the editor.
 
 ### Ticket Action Buttons
 
@@ -136,7 +145,36 @@ You have two choices:
 
 ![New reply on this ticket dialog](/images/ticket-management/daily-operations/view-manage-ticket-entries/new-reply-while-writing.webp)
 
+### Reply as Another Agent
+
+You can send a reply in a teammate's name, for example when you cover for the agent who usually talks to this customer.
+
+::: info
+To see this option, you need the **Reply as Another Agent** permission, along with **Manage Others Tickets** and **Assign Agents**. WordPress administrators have all of these already. See [Agent Permissions](/permission-management-for-agents#tickets-permissions).
+:::
+
+1. Open the ticket and write your reply.
+2. Click the **More send options** arrow next to the **Reply** button.
+3. Choose **Reply as…** and pick an agent. Use the search box if the list is long.
+4. Check the name under the editor. It reads **Sending as** followed by the agent's name. To switch back, click **Reply as me**.
+5. Click **Reply as** (the button now shows the agent's name), or **Reply as … and close** to close the ticket too.
+
+![The Reply as list open in the send menu, with agents and a search box](/images/ticket-management/daily-operations/view-manage-ticket-entries/reply-as-agent-picker.webp)
+
+What happens next:
+
+* **Your customer** sees the other agent's name, photo and signature.
+* **Your team** sees a **Sent by** label with your name on the reply. The ticket activity also names you.
+* **The agent you replied as** gets a "replied as you" notification when [Internal Notifications](/internal-notifications) are on.
+* **An unassigned ticket** is assigned to the agent you replied as.
+
+![A reply shown under Daniel Park with a Sent by Maya Chen label, and the replied as activity line](/images/ticket-management/daily-operations/view-manage-ticket-entries/reply-sent-by-label.webp)
+
+The list shows only agents who can reply on that ticket. Internal notes, drafts and scheduled replies cannot be sent as another agent.
+
 ### Preview PDF and Markdown Attachments
+
+Images, PDF, text, audio and video attachments can open in your browser. Other file types download.
 
 Click a **PDF** or **Markdown** (`.md`) attachment in the conversation to read it in a preview window without downloading it. From the preview you can:
 

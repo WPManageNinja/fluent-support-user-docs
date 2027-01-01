@@ -63,6 +63,14 @@ To reply to the ticket, click on the **Add Reply** button. Your ticket reply wil
 
 >Replies from CC users are treated as coming from the primary customer i.e., CC users can reply to the agent directly from their mailbox.
 
+The **Apply CC** button shows only on tickets that came in by email.
+
+## Attachments in Incoming Emails
+
+Files attached to an incoming email are saved with the ticket. If a file is too large or its type is not allowed, it is not saved, and the ticket shows its name so you can ask the customer to send it another way.
+
+The size limit is **25 MB** per file by default. To change it, see [Largest Email Attachment](/file-upload-integrations#largest-email-attachment).
+
 ## How Automatic Emails Are Handled
 
 Not every email that reaches your inbox is written by a person. Out-of-office replies, delivery failures, and system notices can open tickets you don't need, reopen closed tickets, or even start an endless back-and-forth between two autoresponders. Fluent Support Pro sorts these emails for you, with nothing to set up.

@@ -189,7 +189,7 @@ Click a customer in the list to open their profile. A breadcrumb at the top (**C
 
 At the top right of the profile:
 
-* **Edit:** Opens the **Update customer** window, where you can change the name, email, job title, note, address and **Status**. Click **Update Customer** to save.
+* **Edit:** Opens the **Update customer** window, where you can change the name, job title, note, address and **Status**. Click **Update Customer** to save. The email address can't be changed here.
 * The three-dot menu contains:
     * **View in ticket list:** Opens the main ticket list filtered to this customer.
     * **Reset photo to Gravatar:** Removes a custom photo and goes back to the customer's Gravatar. This only shows when the customer has a custom photo.

@@ -25,6 +25,10 @@ Then, paste the **Webhook Link,** map the **Key** field following the Incoming W
 
 ![Send Data Using Incoming Webhook](/images/integrations-channels/core-integrations/incoming-webhook/send-data-using-incoming-webhook-postman-platform-1.webp)
 
+::: info
+Only the fields in the **Fillable Fields** table on the Incoming Webhook page are meant for this request. Extra customer fields and CC addresses are ignored. If you send a priority you don't offer, the ticket is saved as **Normal**.
+:::
+
 Here, you can see a **ticket** is **created** **automatically** in Fluent Support.
 
 ![Automatically created ticket](/images/integrations-channels/core-integrations/incoming-webhook/ticket-created-in-fluent-support-1.webp)

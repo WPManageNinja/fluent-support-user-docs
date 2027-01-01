@@ -70,17 +70,23 @@ Now fill in all the fields with the necessary information (**Account SID** , **A
 
 Once you are done, do not forget to click the **Save Settings** button.
 
+::: info
+For security, the **Auth Token** shows as `********` after you save. Leave the `********` in place to keep the saved value when you change other settings. To replace it, enter the new value and save.
+:::
+
 ![Twilio Integration Settings](/images/integrations-channels/messaging-apps/managing-tickets-using-whatsapp/twilio-integration-settings-1.webp)
 
 **A brief explanation of other options mentioned above –**
 
   * **Notification Events:** Using this option, choose for which instances you want to be notified through Twilio. The available notification events are – **Ticket Created** , **Ticket Closed** , **Replied by Customer** , and **Ticket** **Assigned** **To** **Agent**.  
 
-  * ****Enable Twilio Integration** :** Enable this option, to get the two other options for enabling replies from WhatsApp through agents.  
+  * ****Enable Twilio Integration** :** Enable this option, to get the option that lets agents reply from WhatsApp.  
 
-  * **Enable Reply From WhatsApp (Agent can directly reply from Telegram):** You can also enable this option so that your support agents can directly reply from WhatsApp. To **enable this** you need to **copy the provided URL** and paste it to **When a message comes in** field under the **Sandbox Settings** tab in Twilio.  
+  * **Enable Reply From WhatsApp (Agent can directly reply from WhatsApp):** You can also enable this option so that your support agents can directly reply from WhatsApp. To **enable this** you need to **copy the provided URL** and paste it to **When a message comes in** field under the **Sandbox Settings** tab in Twilio.  
 
-  * **Fallback Agent for reply from WhatsApp message:** Using this option, you can select a specific fallback agent from the dropdown list for replies from WhatsApp messages.
+::: info
+An agent can reply only from the WhatsApp number saved on their profile. Replies from any other number are not added to the ticket. See the steps below to save the number.
+:::
 
 ## Reply Tickets From WhatsApp #
 
@@ -103,10 +109,10 @@ Make sure to include the **Country Code** when adding this number. Now you can r
 ![WhatsApp number field](/images/integrations-channels/messaging-apps/managing-tickets-using-whatsapp/managing-tickets-using-whatsapp:whatsapp-number-field-inside-twilio-integration-3.webp)
 
 >[!Note]
->To reply to any specific tickets directly from WhatsApp chat, you’ll have to type in **Ticket number** before the message. For example, to reply to ticket no. 33 you have to type **33** and then type your response.
+>To reply to a specific ticket from WhatsApp, start your message with the ticket ID between double hash signs. For example, to reply to ticket 33, type **##33##** and then your response. The ticket ID must be the first thing in the message, or the reply is not added.
 
 >[!Note]
->To reply and close the ticket in one message, add **[close]** anywhere in your reply. Fluent Support removes the word before sending your response, then closes the ticket. If your message is only **[close]**, the ticket closes without a reply.
+>To reply and close the ticket in one message, add **[close]** anywhere after the ticket ID, for example **##33## Your refund is on its way. [close]**. Fluent Support removes the word before sending your response, then closes the ticket. To close the ticket without a reply, send only **##33## [close]**.
 
 
 ---

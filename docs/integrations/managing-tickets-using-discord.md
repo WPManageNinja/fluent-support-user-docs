@@ -38,6 +38,10 @@ Create a bot here with your relevant name and save it. Now click on the **Copy W
 
 Now **Paste** the **Webhook URL** in your Fluent Support and click on the **Save Settings** button.
 
+::: info
+For security, the **Webhook URL** shows as `********` after you save. Leave the `********` in place to keep the saved value when you change other settings. To replace it, enter the new value and save.
+:::
+
 ![Save Discord Settings](/images/integrations-channels/messaging-apps/managing-tickets-using-discord/discord-notification-settings-save-scaled-1.webp)
 
 ## **Ticket Notification View in Discord** 
