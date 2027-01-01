@@ -31,8 +31,13 @@ Make sure that:
 
 * Fluent Support Pro is active on the support site.
 * Both sites are served over **HTTPS**. Application Passwords and customer data travel between the two sites, so Remote Portal needs a secure connection.
+* Your main site **confirms customer email addresses**. See the warning below.
 * **Application Passwords** are available on the support site. Some security plugins turn them off.
 * You are logged in as a **site administrator** on the support site. Only an administrator can connect or disconnect Remote Portal.
+
+::: warning Confirm email addresses on your main site
+Remote Portal finds a customer's tickets by their email address. Make sure people confirm their email when they register on your main site or change it there. Otherwise, someone could enter another person's email and see their tickets.
+:::
 
 ## Step 1: Turn On Remote Portal
 

@@ -1,0 +1,27 @@
+{
+ "outDir": "docs/public/images/ticket-management/daily-operations/view-manage-ticket-entries",
+ "viewport": {
+  "width": 1600,
+  "height": 1300
+ },
+ "steps": [
+  {
+   "admin": "/tickets"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": {
+    "name": "ticket-list-views",
+    "clip": "app",
+    "crop": {
+     "left": 0,
+     "top": 114,
+     "width": 478,
+     "height": 2030
+    }
+   }
+  }
+ ]
+}

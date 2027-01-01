@@ -124,13 +124,13 @@ Once connected, your AI assistant gets access to **22 Fluent Support tools**, pl
 
 ### Ticket Tools
 
-- **List tickets** (`fluent-support-list-tickets`): Browse and filter tickets by status, agent, date, keyword, whose turn it is to reply, and more.
+- **List tickets** (`fluent-support-list-tickets`): Browse and filter tickets by status, agent, date, keyword, whose turn it is to reply, and more. Email addresses are included only if your account has the **Access Private Data** permission.
 - **Get a ticket** (`fluent-support-get-ticket`): Read the full details of any ticket, including the whole conversation thread.
 - **Create a ticket** (`fluent-support-create-ticket`): Open a new ticket on behalf of a customer.
 - **Update a ticket** (`fluent-support-update-ticket`): Change a ticket's title, priority, status, product, Business Inbox, or assigned agent, several at once. This is also how the AI assigns a ticket to an agent, or reopens a closed ticket by setting it back to active.
 - **Close a ticket** (`fluent-support-close-ticket`): Mark a resolved ticket as closed, optionally with a final reply and an internal note. Ask for a **[silent close](/close-ticket-silently)** to close the ticket without sending the customer a closing notification. This is handy for spam, duplicates, or tickets you have already wrapped up elsewhere.
 - **Delete a ticket** (`fluent-support-delete-ticket`): Permanently remove a ticket.
-- **Merge tickets** (`fluent-support-merge-tickets`) *(Pro)*: Combine duplicate tickets into one.
+- **Merge tickets** (`fluent-support-merge-tickets`) *(Pro)*: Combine duplicate tickets into one. Your account needs the same permissions as on the ticket screen: **Merge Tickets** and a permission to manage tickets.
 - **Split a ticket** (`fluent-support-split-ticket`) *(Pro)*: Move one message out of a ticket into a new ticket, for example when a customer raises a second, unrelated issue in the same thread. The customer is not emailed about the new ticket unless you ask for it.
 - **Bulk action** (`fluent-support-bulk-action`): Close, assign, tag, or reply to up to 50 tickets in a single command.
 

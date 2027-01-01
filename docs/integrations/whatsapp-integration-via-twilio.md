@@ -80,11 +80,13 @@ After you save, the Auth Token shows as `********` on this page. This keeps it p
 
   * **Notification Events:** Using this option, choose for which instances you want to be notified through Twilio. The available notification events are – **Ticket Created** , **Ticket Closed** , **Replied by Customer** , and **Ticket** **Assigned** **To** **Agent**.  
 
-  * ****Enable Twilio Integration** :** Enable this option, to get the two other options for enabling replies from WhatsApp through agents.  
+  * ****Enable Twilio Integration** :** Enable this option, to show the option for replying from WhatsApp.  
 
-  * **Enable Reply From WhatsApp (Agent can directly reply from Telegram):** You can also enable this option so that your support agents can directly reply from WhatsApp. To **enable this** you need to **copy the provided URL** and paste it to **When a message comes in** field under the **Sandbox Settings** tab in Twilio.  
+  * **Enable Reply From WhatsApp (Agent can directly reply from WhatsApp):** You can also enable this option so that your support agents can directly reply from WhatsApp. To **enable this** you need to **copy the provided URL** and paste it to **When a message comes in** field under the **Sandbox Settings** tab in Twilio.  
 
-  * **Fallback Agent for reply from WhatsApp message:** Using this option, you can select a specific fallback agent from the dropdown list for replies from WhatsApp messages.
+::: warning
+From **version 2.5.3**, the **Fallback Agent** setting is removed. Fluent Support accepts a WhatsApp reply only when it comes from a number saved on an agent's profile. If your team relied on the fallback agent, add each agent's number as shown below.
+:::
 
 ## Reply Tickets From WhatsApp #
 
@@ -102,7 +104,7 @@ Now, again go back to **Settings** from **Fluent Support** **Dashboard** and ope
 
 Scroll down to **Twilio Integration** and paste the **WhatsApp Number** you copied before. Then, hit the **Update** button.
 
-Make sure to include the **Country Code** when adding this number. Now you can receive ticket notifications on the Twilio chat in WhatsApp and submit responses by replying to the ticket notifications.
+Make sure to include the **Country Code** when adding this number. Spaces, dashes and brackets in the number are fine. Now you can receive ticket notifications on the Twilio chat in WhatsApp and submit responses by replying to the ticket notifications.
 
 ![WhatsApp number field](/images/integrations-channels/messaging-apps/managing-tickets-using-whatsapp/managing-tickets-using-whatsapp:whatsapp-number-field-inside-twilio-integration-3.webp)
 

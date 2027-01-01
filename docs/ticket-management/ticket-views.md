@@ -6,7 +6,7 @@ Ticket Views give every agent a clear starting point. The sidebar on the **Ticke
 
 Go to **FluentSupport > Tickets**. The views sit in the **Ticket Filters** sidebar on the left.
 
-![The Ticket Filters sidebar with My Work, Needs Attention, Priority, Status and Tags views](/images/ticket-management/daily-operations/ticket-views/ticket-views-sidebar.webp)
+![The Ticket Filters sidebar with My Work, Needs Attention, Agent Priority, Status and Tags views](/images/ticket-management/daily-operations/ticket-views/ticket-views-sidebar.webp)
 
 ## The Views
 
@@ -18,7 +18,7 @@ Go to **FluentSupport > Tickets**. The views sit in the **Ticket Filters** sideb
 **Needs Attention**
 - **Waiting For Reply:** tickets where the customer is waiting for an answer.
 
-**Priority**
+**Agent Priority**
 - One view per priority, with the highest priority on top. Critical tickets stand out.
 
 **Status**

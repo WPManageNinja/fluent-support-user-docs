@@ -110,7 +110,7 @@ Now, enter the requirement details below:
   * **Enable Conditional Logics:** If checked, the user **must** fill out this field before submitting the form.
   * **Required:** Check the **Required** box if you want to make course selection mandatory for ticket submission. 
 
-After that, click the green **Add** button at the bottom to save and create the custom field.
+After that, click the green **Add** button at the bottom to save and create the custom field. Customers see only your published courses in this field. Draft courses are not listed.
 
 ![Saving the new FluentCommunity custom field](/images/integrations-channels/core-integrations/fluent-community-integration/custom-field-3-scaled-1.webp)
 

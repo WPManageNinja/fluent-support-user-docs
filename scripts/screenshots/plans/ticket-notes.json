@@ -6,10 +6,48 @@
  },
  "steps": [
   {
-   "admin": "/tickets/901/view"
+   "mock": {
+    "url": "admin.php?page=fluent-support",
+    "replace": [
+     [
+      "admin admin",
+      "Alex Rivera"
+     ],
+     [
+      "admin%2Badmin",
+      "Alex%2BRivera"
+     ],
+     [
+      "admin+admin",
+      "Alex+Rivera"
+     ]
+    ]
+   }
   },
   {
-   "wait": 2500
+   "mock": {
+    "url": "/fluent-support/v2/",
+    "replace": [
+     [
+      "admin admin",
+      "Alex Rivera"
+     ],
+     [
+      "admin%2Badmin",
+      "Alex%2BRivera"
+     ],
+     [
+      "admin+admin",
+      "Alex+Rivera"
+     ]
+    ]
+   }
+  },
+  {
+   "admin": "/tickets/919/view"
+  },
+  {
+   "wait": 1500
   },
   {
    "hideCss": ".el-popper.is-dark"
@@ -47,7 +85,7 @@
    "click": ".fs_saved_replies_box button"
   },
   {
-   "wait": 1200
+   "wait": 4000
   },
   {
    "shot": {

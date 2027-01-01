@@ -12,8 +12,7 @@ Reply and Note share the same editor, so anything you have typed stays in place 
 
 ![The internal note editor open on a ticket, with the Cancel Notes button highlighted](/images/ticket-management/daily-operations/internal-notes/ticket-notes-1.webp)
 
-**Here,** you will find the **Add Media** option where you can insert any media file within a note.  
-Or, upload an external file using the **Browse Files** button.
+Click **Add Image** to place an image inside the note, or paste one into the editor. To attach any other file, use the **Browse File** button. Images in notes can be opened only by people who can see the note.
 
 You can ask **AI** for your internal note suggestions. Simply click on the AI button and AI will give you the internal note suggestion. 
 

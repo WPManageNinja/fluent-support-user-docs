@@ -46,10 +46,15 @@ class Harness {
     this.browser = await chromium.launch({ executablePath: this.o.chrome, headless: true });
     this.context = await this.browser.newContext({ viewport: this.o.viewport, deviceScaleFactor: this.o.scale });
     this.page = await this.context.newPage();
+    this.page.setDefaultTimeout(10000); // a wrong selector fails fast
     return this.page;
   }
 
-  async close() { if (this.browser) await this.browser.close(); }
+  async close() {
+    // A mocked request can still be waiting for the site when the last shot is done.
+    if (this.page) await this.page.unrouteAll({ behavior: 'ignoreErrors' }).catch(() => {});
+    if (this.browser) await this.browser.close();
+  }
 
   async setViewport(v) {
     this.o.viewport = { ...this.o.viewport, ...v };
@@ -118,6 +123,19 @@ class Harness {
   async hideCss(selector) {
     await this.page.addStyleTag({ content: `${selector} { display: none !important; }` });
     await this.page.waitForTimeout(200);
+  }
+
+  // Change a response on its way to the browser. Later mocks win, and unhandled ones fall through.
+  async mock({ url, json, file, merge, replace }) {
+    await this.page.route(u => u.href.includes(url), async (route) => {
+      if (json) return route.fulfill({ json });
+      if (file) return route.fulfill({ path: path.resolve(__dirname, '..', '..', '..', file) });
+      const response = await route.fetch();
+      let body = await response.text();
+      for (const [from, to] of replace || []) body = body.split(from).join(to);
+      if (merge) body = JSON.stringify({ ...JSON.parse(body), ...merge });
+      return route.fulfill({ response, body });
+    });
   }
 
   async scrollTop() {

@@ -4,12 +4,16 @@ Stay updated with the latest improvements, new features, bug fixes, and performa
 
 ## Fluent Support v2.5.3
 
-*Released on Dec 29, 2026*
+*Released on Dec 30, 2026*
 
 ::: code-group
 
 ```markdown [✨ Newly Added]
 • Added reply as another agent, also through MCP, with a new permission. Your team still sees who sent it
+• Added an Add Image button in ticket editors. Images are saved with the ticket, not in the Media Library
+• Added a check in File Storage Settings that shows if your server blocks direct access to ticket files, with an nginx rule to add
+• Added a setting for the largest email attachment. The ticket names each file that was too large to save (Pro)
+• Added the WP-CLI command wp fluent_support secure_files, which gives old email attachments random names
 ```
 
 ```markdown [🚀 Improvements]
@@ -17,6 +21,19 @@ Stay updated with the latest improvements, new features, bug fixes, and performa
 • Ticket activity always names who did it, and new activity shows without a reload
 • Only agents with Manage Overall Settings can add, edit or delete Agent Groups
 • Slack, Telegram, Discord and Twilio credentials are masked on the settings screen (Pro)
+• Incoming Webhook ignores Cc and extra sender fields, and no longer returns customer details (Pro)
+• Agents reply from WhatsApp only with the number saved on their profile (Pro)
+• Images in customer messages load faster, straight from your web server when it allows that
+• Attachments open in the browser only when they are images, PDF, text, audio or video. Other files download
+• The ticket link and private customer smartcodes are safer in agent and workflow replies
+• Ticket lists show email addresses only to agents who can access private data
+• The Manage Workflows and Manage Overall Settings permissions have tooltips that explain what they include
+• Merging tickets through MCP needs the same permissions as on the ticket screen
+• Agents can save only the listed choices of a custom field (Pro)
+• Cc addresses on a draft reply join the ticket when the draft is sent
+• FluentCRM sync fills only the empty fields of an existing contact
+• Customer Portal search and sorting use only the fields the customer can see
+• The WordPress personal data export leaves out your team's priority, tags and hidden tickets
 ```
 
 ```markdown [🐞 Bug fixes]
@@ -25,6 +42,14 @@ Stay updated with the latest improvements, new features, bug fixes, and performa
 • Fixed customer reply emails printing raw smartcodes on unassigned tickets
 • Fixed a refused Telegram save replacing your working settings (Pro)
 • Fixed form submissions with an upload URL failing when Fluent Forms Pro is not active
+• Fixed pasted images that stopped loading after an edit, in drafts or in bulk replies
+• Fixed pasted images being removed from a saved reply draft after 2 hours
+• Fixed a copied image being lost when the first message was deleted
+• Fixed the Split Ticket form showing the text of the message split before
+• Fixed Telegram replies going to the wrong ticket when the customer's text had a # number (Pro)
+• Fixed draft FluentCommunity courses showing in the course custom field (Pro)
+• Fixed the AI activity log showing the wrong agent
+• Fixed login and signup not going to the redirect address you set
 • Hardened several areas through ongoing audits
 ```
 
@@ -32,6 +57,10 @@ Stay updated with the latest improvements, new features, bug fixes, and performa
 
 ::: warning Check these after you update
 * **Incoming Webhook (Pro):** It now accepts only the fields listed on its settings screen, plus attachments. The response returns only the type, message and IDs. See [Accepted Fields](/incoming-webhook#accepted-fields).
+* **WhatsApp replies (Pro):** The Fallback Agent setting is removed. Add each agent's WhatsApp number to their profile, or their replies are not accepted. See [Managing Tickets Using WhatsApp](/whatsapp-integration-via-twilio).
+* **Ticket files:** Open **Settings > File Upload Integrations** to see if your server blocks direct access to ticket files. See [Block Direct Access to Ticket Files](/file-upload-integrations#block-direct-access-to-ticket-files).
+* **Smartcodes in replies:** The ticket link now asks for a login, and private customer fields stay empty. Email templates work as before. See [Smartcodes in Agent Replies](/customize-email-notifications#smartcodes-in-agent-replies).
+* **REST API:** To create or split a ticket, or change its customer, by customer ID, the user needs access to that customer. Fields the plugin sets itself, such as the ticket number and status, are ignored.
 * **Agent smartcodes in emails:** They now show only the agent's name, email, title, photo and signature. See [Agent Smartcodes](/customize-email-notifications#agent-smartcodes).
 * **Agent Groups:** Only agents with the **Manage Overall Settings** permission can add, edit or delete groups. See [Agent Groups](/agent-group).
 :::

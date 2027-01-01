@@ -106,7 +106,7 @@ Setting a new password from the link in that email also verifies the address. On
 
 ### C. Disable Public Ticket Interaction 
 
-Enabling ‘**Disable Public Ticket Interaction’** allows only logged-in users to reply to tickets. If you uncheck the option, users can reply to tickets without logging in using a signed URL.
+Enabling ‘**Disable Public Ticket Interaction’** allows only logged-in users to reply to tickets. If you uncheck the option, users can reply to tickets without logging in using a signed URL. While the option is on, ticket links in emails you sent earlier also open the Customer Portal and ask for a login.
 
 ![Disable Public Ticket Interaction](/images/setup-configuration/customer-portal/customer-support-portal-setup/disable-public-ticket-1.webp)
 

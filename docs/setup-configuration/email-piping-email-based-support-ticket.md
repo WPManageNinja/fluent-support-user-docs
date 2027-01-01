@@ -120,4 +120,16 @@ A reply by email is handled the same way as a reply from the Customer Portal:
 * The ticket status stays as it is. A reply to a **New** ticket no longer turns it **Active**. A reply to a **Closed** ticket still reopens it.
 * A reply that has only attachments and no text is saved to the ticket. It is no longer rejected.
 
+### Attachments That Are Too Large
+
+Fluent Support saves files from an incoming email up to **25 MB** each. A larger file is not saved. The ticket and the message are still created, and a line on the ticket names the file and gives the reason, so your agent can ask for it another way. Customers do not see this line.
+
+![A line on the ticket says that a file from an email was not saved because it is larger than the limit](/images/setup-configuration/business-inboxes/email-piping-email-based-support-ticket/email-attachment-not-saved.webp)
+
+To change the limit, go to **Settings > File Upload Integrations** and edit **Largest email attachment (MB)**. See [Largest Email Attachment](/file-upload-integrations#largest-email-attachment).
+
+::: info
+Files of a type that Fluent Support does not accept, such as signature or calendar files, are skipped without a line on the ticket.
+:::
+
 If you want to know more details about Email Piping, you can also read this [What is Email Piping and Why?](https://fluentsupport.com/what-is-email-piping-and-why/)  

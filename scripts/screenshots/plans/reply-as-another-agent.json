@@ -1,0 +1,161 @@
+{
+ "outDir": "docs/public/images/ticket-management/daily-operations/reply-as-another-agent",
+ "viewport": {
+  "width": 1600,
+  "height": 1500
+ },
+ "steps": [
+  {
+   "mock": {
+    "url": "admin.php?page=fluent-support",
+    "replace": [
+     [
+      "admin admin",
+      "Alex Rivera"
+     ],
+     [
+      "admin%2Badmin",
+      "Alex%2BRivera"
+     ],
+     [
+      "admin+admin",
+      "Alex+Rivera"
+     ]
+    ]
+   }
+  },
+  {
+   "mock": {
+    "url": "/fluent-support/v2/",
+    "replace": [
+     [
+      "admin admin",
+      "Alex Rivera"
+     ],
+     [
+      "admin%2Badmin",
+      "Alex%2BRivera"
+     ],
+     [
+      "admin+admin",
+      "Alex+Rivera"
+     ]
+    ]
+   }
+  },
+  {
+   "mock": {
+    "url": "/reply-as-agents",
+    "json": {
+     "agents": [
+      {
+       "id": 189,
+       "full_name": "Alex Rivera",
+       "photo": "https://ui-avatars.com/api/Alex+Rivera/128",
+       "title": "",
+       "is_assigned": false
+      },
+      {
+       "id": 317,
+       "full_name": "Jane Kim",
+       "photo": "https://ui-avatars.com/api/Jane+Kim/128",
+       "title": "Billing Specialist",
+       "is_assigned": true
+      },
+      {
+       "id": 318,
+       "full_name": "Sam Patel",
+       "photo": "https://ui-avatars.com/api/Sam+Patel/128",
+       "title": "Technical Support",
+       "is_assigned": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "admin": "/tickets/920/view"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "hideCss": ".el-popper.is-dark"
+  },
+  {
+   "click": ".fs_composer_prompt"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "eval": "(()=>{const e=tinymce.activeEditor||tinymce.editors[0];e.setContent('<p>Hi Jamie,</p><p>Your account is on the yearly plan. I have sent a corrected October invoice to your email.</p>');e.fire('input');e.fire('change');e.save();})()"
+  },
+  {
+   "wait": 400
+  },
+  {
+   "click": {
+    "role": "button",
+    "name": "More send options"
+   }
+  },
+  {
+   "wait": 700
+  },
+  {
+   "shot": {
+    "name": "reply-as-menu",
+    "clip": "app",
+    "crop": {
+     "height": 1900
+    },
+    "highlights": [
+     ".fs_reply_as_menu_item"
+    ]
+   }
+  },
+  {
+   "click": ".fs_reply_as_menu_item"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": {
+    "name": "reply-as-pick-agent",
+    "clip": "app",
+    "crop": {
+     "height": 1900
+    },
+    "highlights": [
+     {
+      "selector": ".fs_reply_as_option",
+      "hasText": "Jane Kim"
+     }
+    ]
+   }
+  },
+  {
+   "click": {
+    "selector": ".fs_reply_as_option",
+    "hasText": "Jane Kim"
+   }
+  },
+  {
+   "wait": 800
+  },
+  {
+   "shot": {
+    "name": "reply-as-selected",
+    "clip": "app",
+    "crop": {
+     "height": 1900
+    },
+    "highlights": [
+     ".fs_draft_response_actions"
+    ]
+   }
+  }
+ ]
+}

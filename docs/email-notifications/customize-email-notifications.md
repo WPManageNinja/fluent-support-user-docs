@@ -59,6 +59,19 @@ To show a default text when a value is missing, add it after a `|`. For example,
 From **version 2.5.3**, no other agent field is shown in emails. If your template uses one, such as the agent's address or note, that spot shows its default text or stays empty.
 :::
 
+## Smartcodes in Agent Replies
+
+Some smartcodes work differently when an agent uses them in a reply, a saved reply or a workflow reply. This keeps private details away from the customer and the team:
+
+| Smartcode | In email templates | In agent and workflow replies |
+|---|---|---|
+| <code v-pre>{{ticket.public_url}}</code> | Direct link that can open the ticket without a login | Normal ticket link, which asks for a login |
+| <code v-pre>{{customer.note}}</code> and other private customer fields, such as the IP address | Shows the value | Shows its default text or stays empty |
+
+::: info
+This changed in **version 2.5.3**. Your email templates work as before.
+:::
+
 ## Sender Name
 
 Agent replies use the **From Name** chosen in the business inbox's **Inbox Settings** (inbox name, replying agent's name, or custom). Automatic emails always use the inbox name. See [Web & Email-Based Settings in Business Inbox](/web-and-email-settings-in-business-inbox) for details.

@@ -1,0 +1,79 @@
+{
+ "outDir": "docs/public/images/setup-configuration/ticket-forms-fields/file-upload-integrations",
+ "viewport": {
+  "width": 1600,
+  "height": 1500
+ },
+ "steps": [
+  {
+   "mock": {
+    "url": "settings/remote-upload-settings",
+    "merge": {
+     "enabled_driver": "local"
+    }
+   }
+  },
+  {
+   "admin": "/settings/upload_integration"
+  },
+  {
+   "wait": 3000
+  },
+  {
+   "shot": {
+    "name": "block-direct-access",
+    "clip": "app",
+    "crop": {
+     "height": 1120
+    },
+    "highlights": [
+     {
+      "role": "button",
+      "name": "Copy nginx rule"
+     }
+    ]
+   }
+  },
+  {
+   "shot": {
+    "name": "largest-email-attachment",
+    "clip": {
+     "element": "div:has(> .fs_storage_size_input)",
+     "pad": 20
+    }
+   }
+  },
+  {
+   "mock": {
+    "url": "upload-folder-access",
+    "merge": {
+     "status": "protected"
+    }
+   }
+  },
+  {
+   "admin": "/settings/products"
+  },
+  {
+   "admin": "/settings/upload_integration"
+  },
+  {
+   "wait": 2500
+  },
+  {
+   "shot": {
+    "name": "file-upload-integration-configure-1-1",
+    "clip": "app",
+    "crop": {
+     "height": 1500
+    },
+    "arrows": [
+     {
+      "target": ".fs_storage_integration_card:has-text(\"Dropbox\") button",
+      "from": "left"
+     }
+    ]
+   }
+  }
+ ]
+}

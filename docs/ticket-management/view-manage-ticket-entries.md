@@ -26,7 +26,7 @@ Most views show a live count next to their name. The counts refresh as the list 
 
 * **Waiting For Reply:** Open tickets where the customer is waiting on your team. This includes new tickets, tickets with no agent reply yet, and tickets where the customer replied after the last agent reply. The count is highlighted when it is above zero.
 
-### Priority
+### Agent Priority
 
 One view for each agent priority, from highest to lowest: **Critical**, **Medium** and **Normal**. Each view and its count include only open tickets with that **Agent Priority**. The **Critical** count is highlighted when it is above zero.
 
@@ -52,7 +52,7 @@ The counts include only the tickets you are allowed to see. If your access is li
 
 ### Collapse the Sidebar and Groups
 
-* Click a group name, such as **My Work** or **Priority**, to fold or unfold that group. Fluent Support remembers which groups you closed in your browser.
+* Click a group name, such as **My Work** or **Agent Priority**, to fold or unfold that group. Fluent Support remembers which groups you closed in your browser.
 * Click the arrow button next to **Ticket Filters** (**Collapse Sidebar**) to shrink the sidebar to a narrow column of icons. Hover over an icon to see the view name. The collapsed sidebar hides **Saved Filters** and **Tags**. Click the button again (**Expand Sidebar**) to bring the full sidebar back.
 
 On phones and tablets, the sidebar is hidden so the list starts at the top of the screen. Tap the list title to open **Ticket Views** and pick a view.
@@ -97,7 +97,7 @@ The view switcher and the position control appear when you open a ticket from th
 
 At the top of the conversation you will see a reply bar that reads **Reply to** followed by the customer's name. Click it to open the reply editor. While the editor is open, the bar changes to **Cancel Reply** and **Notes**.
 
-* **Reply:** Opens the text editor to respond to the customer. You can format text (bold, italic), add links, and use the **Add media** button to upload files. **Cancel Reply** closes the editor again.
+* **Reply:** Opens the text editor to respond to the customer. You can format text (bold, italic), add links, [add images](#add-images-to-a-message), and attach files with **Browse File**. **Cancel Reply** closes the editor again.
 * **Note:** Switches the editor to an internal note that only your team can see. This is ideal for team collaboration and private context. Learn more in [Internal Notes](/internal-notes).
 * **Business Inbox:** Shows the business inbox associated with the ticket and lets you move the ticket to a different one.
 * **Product/Service:** Displays the specific product or service the customer is inquiring about.
@@ -112,6 +112,20 @@ At the top of the conversation you will see a reply bar that reads **Reply to** 
 * **Reply as…**: Send your reply in a teammate's name. You find it under the arrow next to the **Reply** button, if you have the permission. Learn more in [Reply as Another Agent](/reply-as-another-agent).
 
 ![The reply editor open on a ticket, with Cancel Reply, Notes, the business inbox, the product and the AI assistant button highlighted](/images/ticket-management/daily-operations/view-manage-ticket-entries/ticket-management-3.webp)
+
+### Add Images to a Message
+
+Click **Add Image** above the editor to place an image inside your text, for example a screenshot that shows the customer where to click. You can choose more than one image at a time. You can also paste an image straight into the editor.
+
+![The reply editor with the Add Image button highlighted and an image placed in the text](/images/ticket-management/daily-operations/view-manage-ticket-entries/add-image.webp)
+
+* Use **JPG**, **PNG**, **GIF** or **WebP** images. To send any other file, use **Browse File** under **Add Attachment**.
+* The image is saved with the ticket. It does not appear in your WordPress Media Library.
+* **Add Image** is in the reply, internal note, new ticket, split ticket and edit message editors.
+
+::: info
+From **version 2.5.3**, **Add Image** replaces the **Add media** button in ticket editors. Saved replies and agent signatures still use **Add media**.
+:::
 
 ### Ticket Action Buttons
 
@@ -145,7 +159,7 @@ Click a **PDF** or **Markdown** (`.md`) attachment in the conversation to read i
 * Click **Open in new tab** to open the file in a new browser tab.
 * Click **Download** to save the file.
 
-Other file types open or download as before. To skip the preview, hold **Ctrl** (or **Cmd** on a Mac) while you click, and the file opens in a new tab.
+Images, text, audio and video files open in the browser. All other files, such as ZIP, CSV and Word files, download to your device. To skip the preview, hold **Ctrl** (or **Cmd** on a Mac) while you click, and the file opens in a new tab.
 
 ::: info
 Customers get the same preview when they open a PDF or Markdown attachment in the [Customer Portal](/customer-support-portal-dashboard). Files kept on a remote storage service, such as Amazon S3, are previewed only when they are 10 MB or smaller.

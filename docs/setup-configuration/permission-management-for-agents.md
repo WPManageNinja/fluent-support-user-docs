@@ -36,14 +36,18 @@ Once you are done, hit the **Update** button to save all changes.
 
 ### Workflow Permissions 
 
-  * **Manage Workflows:** Allows the agent to create Workflows.
+  * **Manage Workflows:** Allows the agent to create Workflows. In a workflow, the agent can use every ticket action and all ticket data, such as deleting tickets, even without the separate permission.
   * **Run Workflows:** This allows the agent to run Workflows.
   * **Manage Saved Replies:** The agent can add and delete saved replies.
 
+::: warning
+Give **Manage Workflows** and **Manage Overall Settings** only to agents you trust with tickets from every business inbox. Hover over either name on the agent's **Editor** page to see what it includes.
+:::
+
 ### Settings 
 
-  * **Manage Overall Settings:** The agent can access and make changes in the Business and global settings.
-  * **Access Private Data (Customers, Agents):** The agent can access all the customer and other agent data that are stored in Fluent Support. The agent can also view [Agent Groups](/agent-group), but needs **Manage Overall Settings** as well to add, edit or delete them.
+  * **Manage Overall Settings:** The agent can access and make changes in the Business and global settings. This includes the connections to other services, such as Slack and WhatsApp, which handle tickets from all business inboxes.
+  * **Access Private Data (Customers, Agents):** The agent can access all the customer and other agent data that are stored in Fluent Support. Without it, ticket lists do not show email addresses, and the agent sees a customer's email only on an open ticket. The agent can also view [Agent Groups](/agent-group), but needs **Manage Overall Settings** as well to add, edit or delete them.
 
 ## Reporting 
 

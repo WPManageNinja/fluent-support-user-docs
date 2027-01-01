@@ -76,6 +76,11 @@ Selector forms accepted wherever `<sel>` appears:
 - `{ "selector": "css", "hasText": "Closed" }`: CSS narrowed by text
 - `{ "row": "Business Name", "part": "control" | "row" }`: an Element Plus `.el-form-item` found by its label. Use it on settings forms.
 
+Show a state without saving it:
+- `{ "mock": { "url": "settings/remote-portal", "replace": [["old","new"]] } }` changes what the browser receives (`json`, `file`, `merge` or `replace`). Use it for switched-on settings, demo names, and every upload: the site's active storage is a real remote bucket, so a real upload leaves the machine.
+- `{ "hover": <sel> }` and `{ "setFiles": {...} }` are also available.
+- Ticket IDs in the plans belong to deleted demo tickets. Create new ones with WP-CLI and change the IDs.
+
 Clip rules:
 - `"app"`: the whole Fluent Support admin app. Use for "Accessing…" shots and any shot where the sidebar location matters.
 - `{ "rows": [...], "pad": 24 }`: one or more form rows.

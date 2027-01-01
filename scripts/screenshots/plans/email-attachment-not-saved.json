@@ -1,0 +1,71 @@
+{
+ "outDir": "docs/public/images/setup-configuration/business-inboxes/email-piping-email-based-support-ticket",
+ "viewport": {
+  "width": 1600,
+  "height": 1100
+ },
+ "steps": [
+  {
+   "mock": {
+    "url": "admin.php?page=fluent-support",
+    "replace": [
+     [
+      "admin admin",
+      "Alex Rivera"
+     ],
+     [
+      "admin%2Badmin",
+      "Alex%2BRivera"
+     ],
+     [
+      "admin+admin",
+      "Alex+Rivera"
+     ]
+    ]
+   }
+  },
+  {
+   "mock": {
+    "url": "/fluent-support/v2/",
+    "replace": [
+     [
+      "admin admin",
+      "Alex Rivera"
+     ],
+     [
+      "admin%2Badmin",
+      "Alex%2BRivera"
+     ],
+     [
+      "admin+admin",
+      "Alex+Rivera"
+     ]
+    ]
+   }
+  },
+  {
+   "admin": "/tickets/920/view"
+  },
+  {
+   "wait": 1800
+  },
+  {
+   "hideCss": ".el-popper.is-dark"
+  },
+  {
+   "shot": {
+    "name": "email-attachment-not-saved",
+    "clip": "app",
+    "crop": {
+     "height": 1300
+    },
+    "highlights": [
+     {
+      "selector": ".fs_threads_container .fs_conversation_message, .fs_threads_container > *",
+      "hasText": "A file from an email was not saved"
+     }
+    ]
+   }
+  }
+ ]
+}

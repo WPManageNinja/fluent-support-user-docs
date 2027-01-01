@@ -24,6 +24,13 @@
 //   {"css": "#adminmenumain{display:none}"}            inject arbitrary CSS (e.g. to hide chrome around the WordPress block editor)
 //   {"eval": "wp.data.dispatch('core/block-editor').selectBlock(...)"}   run JS in the page (block/Elementor editors expose no stable selectors)
 //   {"wait": 800}                                       ms
+//   {"hover": <sel>}                                   hover, for tooltips
+//   {"setFiles": {"selector": "css", "files": ["scripts/screenshots/fixtures/a.png"]}}   choose files in a file input (repo-relative paths)
+//   {"mock": {"url": "part-of-the-url", ...}}           change what the browser receives; nothing is saved on the site. Put it before the "admin" step.
+//       "json": {...}                                    answer with this JSON, without asking the site (use it for uploads)
+//       "file": "scripts/screenshots/fixtures/a.png"     answer with this file (repo-relative path)
+//       "merge": {...}                                   the site's JSON answer with these top-level keys changed
+//       "replace": [["admin admin","Alex Rivera"]]       the site's answer with these texts replaced (also works on the admin page itself)
 //   {"shot": {                                          take + annotate + export
 //       "name": "appearance-tab",                        -> <outDir>/<name>.webp
 //       "clip": "app" (#alpha_app: top navbar + sidebar + content) | "viewport" | {"element": <sel>, "pad": 24} | {"rows": ["Business Name","Email"], "pad": 24} | {"x":0,"y":0,"width":800,"height":600},
@@ -81,6 +88,9 @@ async function main() {
         case 'scrollTop': console.log(tag); await h.scrollTop(); break;
         case 'css': console.log(tag, v.slice(0, 60)); await h.page.addStyleTag({ content: v }); await h.page.waitForTimeout(300); break;
         case 'eval': console.log(tag, v.slice(0, 60)); await h.page.evaluate(v); await h.page.waitForTimeout(600); break;
+        case 'hover': console.log(tag, JSON.stringify(v)); await h.loc(v).hover(); await h.page.waitForTimeout(700); break;
+        case 'setFiles': console.log(tag, v.files.join(', ')); await h.page.locator(v.selector).first().setInputFiles(v.files.map(f => path.resolve(REPO, f))); await h.page.waitForTimeout(1500); break;
+        case 'mock': console.log(tag, v.url); await h.mock(v); break;
         case 'wait': console.log(tag, v); await h.page.waitForTimeout(v); break;
         case 'shot': {
           if (only.length && !only.includes(v.name)) { console.log(tag, v.name, '(skipped)'); break; }

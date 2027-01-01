@@ -71,6 +71,49 @@ Do not delete the old bucket, account or app with your storage provider while ti
 
 When a notification email includes attachments, Fluent Support fetches remote files and attaches them to the email as usual. Each email can carry up to **10 MB** of attachments in total. Files that would go over this limit, or that cannot be fetched from the storage, are listed under **Attachments** at the end of the email as download links instead. These links stay valid for **30 days**.
 
+### Largest Email Attachment
+
+With Fluent Support Pro and [email piping](/email-piping-email-based-support-ticket), customers can send files by email. **Largest email attachment (MB)**, at the bottom of the **File Storage Settings** page, sets the biggest file Fluent Support saves from an incoming email. Enter a number from **1** to **50**. The default is **25**, and your change is saved right away.
+
+![The Largest email attachment setting with the value 25](/images/setup-configuration/ticket-forms-fields/file-upload-integrations/largest-email-attachment.webp)
+
+A larger file is not saved, but the ticket shows its name so you can ask for it another way. See [Attachments That Are Too Large](/email-piping-email-based-support-ticket#attachments-that-are-too-large).
+
+## Block Direct Access to Ticket Files
+
+Fluent Support opens attachments only after it checks that the person may see the ticket. Files on your own server also have random names, so their addresses are hard to guess. For added security, your web server should block direct access to the folder they are in.
+
+Fluent Support does this for you on **Apache**. Other servers, such as **nginx**, ignore that rule, so the **File Storage Settings** page checks your server each time you open it. If direct access is open, you see **Recommended: block direct access to ticket files**.
+
+![The Recommended: block direct access to ticket files message with the Copy nginx rule button highlighted](/images/setup-configuration/ticket-forms-fields/file-upload-integrations/block-direct-access.webp)
+
+To block access on nginx:
+
+1. Click **Copy nginx rule**.
+2. Add the rule inside the `server` block of your site, then reload nginx. If you cannot edit the nginx settings, send the rule to your host.
+3. Come back to the page and click **Check again**. When it works, you see **Your server blocks direct access to ticket files now.**
+
+On another server, ask your host to block public access to the `wp-content/uploads/fluent-support` folder. Avatars and images inside messages need to stay open, so they keep showing in the portal and in emails. The nginx rule already allows them.
+
+::: info
+If you see **Recommended: check direct access to ticket files** instead, Fluent Support could not run the check. Click **Open the test file** in a private window. If you can read its text, ask your host to block the folder.
+:::
+
+### Give Old Email Attachments Random Names
+
+Email attachments saved before **version 2.5.2** can still have their original names, which are easier to guess. If you have server access, rename them with WP-CLI:
+
+```bash
+wp fluent_support secure_files --dry-run
+wp fluent_support secure_files
+```
+
+The first command only lists the files. The second one renames them and updates the links inside your tickets.
+
+::: warning
+An image can stop loading in emails you already sent, if the email links straight to one of the renamed files. Back up your site before you run the command.
+:::
+
 ## Moving Existing Files With WP-CLI
 
 Turning on a remote storage only affects **new** uploads. Files that are already on your server stay there. If you have server access, you can move them with WP-CLI. Connect the storage first, as the commands only work with a connected storage.
