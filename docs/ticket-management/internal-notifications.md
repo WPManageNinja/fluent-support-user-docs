@@ -60,7 +60,7 @@ The **Mentions** tab shows notifications whenever an agent is mentioned in a tic
 
 ### Ticket Activity
 
-The **Ticket Activity** tab shows updates such as ticket assignments, customer replies, ticket closing, and reopening events.
+The **Ticket Activity** tab shows updates such as ticket assignments, customer replies, ticket closing, and reopening events. It also tells you when a teammate [replied as you](/view-manage-ticket-entries#reply-as-another-agent).
 
 ### Automation Triggers
 
@@ -103,7 +103,7 @@ Available preferences include:
 After updating your preferences, click **Update Settings** to save the changes.
 
 ::: tip
-Mention notifications are always on by design so agents can never miss when a teammate tags them. All other notification types can be toggled on or off based on your team's workflow.
+Mention notifications are always on by design so agents can never miss when a teammate tags them. "Replied as you" notifications are always on too, so agents know when their name was used. All other notification types can be toggled on or off based on your team's workflow.
 :::
 
 ## Difference Between Internal and Email Notifications

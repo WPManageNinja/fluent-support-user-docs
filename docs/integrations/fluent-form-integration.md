@@ -50,6 +50,10 @@ Next, map your **Input fields** with the corresponding **Ticket fields** on the 
 
 If you do not want to choose from the dropdown options, you can enter your own custom value or shortcode.
 
+::: info
+For the priority, use one your helpdesk offers, such as **Normal**, **Medium** or **Critical**. Any other value is saved as **Normal**.
+:::
+
 ![Dropdown list for fill in the fields](/images/integrations-channels/core-integrations/fluent-form-integration/ticket-title-content-attachment-priority-1.webp)
 
 Once you are done mapping all your fields, click on the **Save Feed** to save all the settings.

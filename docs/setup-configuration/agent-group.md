@@ -8,6 +8,10 @@ Here is everything you need to know to get started with Agent Groups.
 
 Creating a group is the first step to organizing your team. You can create as many groups as you need to fit your business structure.
 
+::: info
+To add, edit or delete groups, an agent needs both the **Manage Overall Settings** and **Access Private Data (Customers, Agents)** [permissions](/permission-management-for-agents#settings). With only **Access Private Data**, they can view groups but not change them.
+:::
+
 1. From your FluentSupport dashboard, navigate to **Global Settings** and click on **Support Staff** in the left-hand menu.
 2. At the top of the screen, you will notice two tabs: Members and Groups. Click on the **Groups** tab.
 3. Click the black **+ Add Group** button on the right side of the screen.

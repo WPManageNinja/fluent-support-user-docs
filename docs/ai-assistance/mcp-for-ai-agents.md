@@ -124,19 +124,19 @@ Once connected, your AI assistant gets access to **22 Fluent Support tools**, pl
 
 ### Ticket Tools
 
-- **List tickets** (`fluent-support-list-tickets`): Browse and filter tickets by status, agent, date, keyword, whose turn it is to reply, and more.
+- **List tickets** (`fluent-support-list-tickets`): Browse and filter tickets by status, agent, date, keyword, whose turn it is to reply, and more. Customer email addresses in ticket lists show only if you have the **Access Private Data** permission.
 - **Get a ticket** (`fluent-support-get-ticket`): Read the full details of any ticket, including the whole conversation thread.
 - **Create a ticket** (`fluent-support-create-ticket`): Open a new ticket on behalf of a customer.
 - **Update a ticket** (`fluent-support-update-ticket`): Change a ticket's title, priority, status, product, Business Inbox, or assigned agent, several at once. This is also how the AI assigns a ticket to an agent, or reopens a closed ticket by setting it back to active.
 - **Close a ticket** (`fluent-support-close-ticket`): Mark a resolved ticket as closed, optionally with a final reply and an internal note. Ask for a **[silent close](/close-ticket-silently)** to close the ticket without sending the customer a closing notification. This is handy for spam, duplicates, or tickets you have already wrapped up elsewhere.
 - **Delete a ticket** (`fluent-support-delete-ticket`): Permanently remove a ticket.
-- **Merge tickets** (`fluent-support-merge-tickets`) *(Pro)*: Combine duplicate tickets into one.
+- **Merge tickets** (`fluent-support-merge-tickets`) *(Pro)*: Combine duplicate tickets into one. You need the same [permissions](/permission-management-for-agents#tickets-permissions) as on the ticket screen.
 - **Split a ticket** (`fluent-support-split-ticket`) *(Pro)*: Move one message out of a ticket into a new ticket, for example when a customer raises a second, unrelated issue in the same thread. The customer is not emailed about the new ticket unless you ask for it.
 - **Bulk action** (`fluent-support-bulk-action`): Close, assign, tag, or reply to up to 50 tickets in a single command.
 
 ### Communication Tools
 
-- **Reply to a ticket** (`fluent-support-reply-to-ticket`): Send a response to the customer as your agent account. The AI can attach files, save the reply as a draft for a person to review, or send a short holding reply (such as "I've passed this to our billing team") that keeps the ticket waiting on your team. Replying to a closed ticket reopens it.
+- **Reply to a ticket** (`fluent-support-reply-to-ticket`): Send a response to the customer as your agent account. The AI can attach files, save the reply as a draft for a person to review, or send a short holding reply (such as "I've passed this to our billing team") that keeps the ticket waiting on your team. Replying to a closed ticket reopens it. If you have the **Reply as Another Agent** permission, you can also ask the AI to [reply in a teammate's name](/view-manage-ticket-entries#reply-as-another-agent). This does not work for drafts.
 - **Add an internal note** (`fluent-support-add-internal-note`): Leave a private note that only your team can see. The AI can @mention a teammate to notify them, and attach files.
 - **Update a draft or note** (`fluent-support-update-response`): Edit the text of a draft reply or internal note the AI wrote. Nothing is sent.
 - **Delete a draft or note** (`fluent-support-delete-response`): Remove a draft reply or internal note the AI wrote. Sent replies cannot be deleted.

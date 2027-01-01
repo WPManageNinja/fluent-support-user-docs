@@ -23,6 +23,8 @@ Times use **UTC**, a world standard time that can differ from your own. Your loc
 
 Choose a time at least one minute from now, and make sure your reply is not empty.
 
+You can't schedule a reply while you are [replying as another agent](/view-manage-ticket-entries#reply-as-another-agent). Click **Reply as me** first.
+
 ## Manage a Scheduled Reply
 
 A scheduled reply appears as a card on the ticket, showing when it sends. The ticket list also shows a **Reply scheduled** badge.

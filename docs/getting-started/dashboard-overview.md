@@ -19,15 +19,16 @@ The dashboard is organized into several key widgets designed to give you instant
 
 ### Quick Statistics Cards
 
-At the top of the dashboard, you will find a set of counter cards that provide a summary of the current day's or overall activity.
-* **New Tickets:** The number of tickets created recently that have not yet been replied to or assigned.
-* **Active Tickets:** The total count of tickets currently open and in progress.
-* **Closed Tickets:** The number of tickets resolved and closed today.
-* **Responses:** The total number of replies sent by your agents today.
-* **Interactions:** Counts the total touch points or interactions made within tickets.
-* **Unassigned Tickets:** The number of tickets that are waiting to be assigned to an agent.
+At the top of the dashboard, you will find a set of counter cards. Except for **Unassigned Tickets**, they count your own work, not the whole team's.
 
-Click any card to open the list of tickets behind that number. Each card also has an info tip that explains what the number counts.
+* **New Tickets:** Your tickets with the **New** status right now.
+* **Active Tickets:** Your tickets with the **Active** status right now.
+* **Closed Tickets:** Your tickets closed today.
+* **Total Responses:** Replies you sent today.
+* **Interactions:** Tickets you replied to today. Each ticket counts once.
+* **Unassigned Tickets:** Open tickets with no agent assigned.
+
+Click the **New**, **Active**, **Closed** or **Unassigned** card to open the matching ticket list. The **Closed Tickets** card counts today only, but its list shows all your closed tickets. Each card also has an info tip that explains what the number counts.
 
 ![Dashboard stat cards with an info tip](/images/getting-started/dasboard/dashboard-stat-cards.webp)
 
@@ -48,7 +49,7 @@ This intelligent widget highlights tickets that need attention based on waiting 
 
 ### Today's Active Tickets By Products
 
-If you have set up **Products** in Fluent Support, this widget categorizes your active tickets by product. This allows you to quickly see which products are generating the most support requests for the day. Click a product tile to open that product's active tickets.
+If you have set up **Products** in Fluent Support, this widget shows how many open tickets are waiting for a reply in each product, so you can quickly see which products need attention. Click a product tile to open those tickets.
 
 ### Personal & Agent Widgets
 

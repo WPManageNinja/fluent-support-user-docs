@@ -24,24 +24,27 @@ Once you are done, hit the **Update** button to save all changes.
   * **View Dashboard:** This allows the agent to view the full dashboard.
   * **Manage Own Tickets:** Only allows for managing the agents’ own assigned tickets.
   * **Manage Unassigned Tickets:** This allows the agent to manage the unassigned tickets.
-  * **Manage Other Tickets:** This allows the agent to manage other agent/s tickets.
+  * **Manage Others Tickets:** This allows the agent to manage other agent/s tickets.
   * **Assign Agents:** This allows the agent to assign agents for a specific tickets.
   * **Delete Tickets & Individual Responses:** Gives the agent the ability to delete tickets.
   * **Merge Tickets:** Allow the agents to merge the tickets.
   * **Split Tickets:** Gives the permission to split the tickets.
   * **Draft Reply:** Using this permission, agents can keep their replies as draft.
-  * **Approved Draft Reply:** This permission allows agents to approve other agents’ draft replies.
+  * **Approve Draft Reply:** This permission allows agents to approve other agents’ draft replies.
+  * **Reply as Another Agent:** Lets the agent [send a reply in a teammate's name](/view-manage-ticket-entries#reply-as-another-agent). The customer sees the teammate, and your team sees who sent it. It also needs **Manage Others Tickets** and **Assign Agents**. Without both, this permission is turned off when you save.
   * **View Tickets (Read Only):** This allows the agent to view the contents of tickets without having the ability to reply, edit, or modify them.
+
+![The Reply as Another Agent permission in the Edit Staff window, with its tooltip listing the required permissions](/images/setup-configuration/agents-permissions/permission-management-for-agent/reply-as-another-agent-permission.webp)
 
 ### Workflow Permissions 
 
-  * **Manage Workflows:** Allows the agent to create Workflows.
+  * **Manage Workflows:** Allows the agent to create Workflows. Workflows can use all ticket actions and data, such as deleting tickets, even if the agent doesn't have the separate permission.
   * **Run Workflows:** This allows the agent to run Workflows.
   * **Manage Saved Replies:** The agent can add and delete saved replies.
 
 ### Settings 
 
-  * **Manage Overall Settings:** The agent can access and make changes in the Business and global settings.
+  * **Manage Overall Settings:** The agent can access and make changes in the Business and global settings. This includes the connections to other services, such as Slack and WhatsApp, which handle tickets from all business inboxes. Together with **Access Private Data**, it also lets the agent add, edit and delete [Agent Groups](/agent-group).
   * **Access Private Data (Customers, Agents):** The agent can access all the customer and other agent data that are stored in Fluent Support. 
 
 ## Reporting 

@@ -101,6 +101,8 @@ If the email isn't verified yet, the portal shows **Verify your email to open su
 
 Setting a new password from the link in that email also verifies the address. Once verified, the portal opens as usual.
 
+<!-- TODO screenshot: the Verify your email to open support screen in the portal; save to /images/setup-configuration/customer-portal/customer-support-portal-setup/verify-email-to-open-support.webp -->
+
 > [!WARNING]
 > Developers can turn this check off with the `fluent_support/require_email_verification` filter. Do this only if you are sure every new account is already email-verified. If your site logs people in right after signup without checking their email, anyone could read another customer's tickets.
 

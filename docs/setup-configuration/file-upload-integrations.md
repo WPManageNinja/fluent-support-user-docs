@@ -71,6 +71,51 @@ Do not delete the old bucket, account or app with your storage provider while ti
 
 When a notification email includes attachments, Fluent Support fetches remote files and attaches them to the email as usual. Each email can carry up to **10 MB** of attachments in total. Files that would go over this limit, or that cannot be fetched from the storage, are listed under **Attachments** at the end of the email as download links instead. These links stay valid for **30 days**.
 
+### Largest Email Attachment
+
+With Fluent Support Pro, you can set the largest file an incoming email may bring into a ticket.
+
+1. Go to **Settings** > **File Upload Integrations**.
+2. Find **Largest email attachment (MB)** below the storage options.
+3. Enter a size from **1** to **50**. The default is **25**. The change is saved when you leave the field.
+
+A larger file is not saved. The ticket shows its name, so you can ask for it another way.
+
+## Block Direct Access to Ticket Files
+
+Files stored on your own server have random names, so their addresses are hard to guess. For added security, your web server should also block direct access to them. Fluent Support checks this when you open **Settings** > **File Upload Integrations**. If you see no notice at the top of the page, there is nothing to do.
+
+![File Storage Settings with the notice to block direct access, the nginx rule and the Copy nginx rule and Check again buttons](/images/setup-configuration/ticket-forms-fields/file-upload-integrations/block-direct-access-notice.webp)
+
+**If you see "Recommended: block direct access to ticket files":**
+
+1. Click **Copy nginx rule**.
+2. Add the rule inside the server block of your site, then reload nginx. If you don't manage the server yourself, send the rule to your host.
+3. Click **Check again**. The notice goes away when access is blocked.
+
+If your server doesn't use nginx, ask your host to block public access to the folder.
+
+**If you see "Recommended: check direct access to ticket files":** Fluent Support could not check by itself. Click **Open the test file** in a private window. If you see its text, ask your host to block public access to that folder.
+
+::: info
+Images inside messages your customers can see may still load directly, so they keep working in emails. Attachments and images in internal notes open only for people who can see them.
+:::
+
+### Rename Old Email Attachments
+
+Email attachments saved before version 2.5.2 can still have their original names, which are easier to guess. If you have server access, give them random names with WP-CLI:
+
+```bash
+wp fluent_support secure_files --dry-run
+wp fluent_support secure_files
+```
+
+The first command only lists the files. The second one renames them and updates the links inside your tickets. It covers only files stored on your own server.
+
+::: warning
+An image in an email you already sent stops loading if that email links straight to a renamed file.
+:::
+
 ## Moving Existing Files With WP-CLI
 
 Turning on a remote storage only affects **new** uploads. Files that are already on your server stay there. If you have server access, you can move them with WP-CLI. Connect the storage first, as the commands only work with a connected storage.

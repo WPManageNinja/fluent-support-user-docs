@@ -73,6 +73,10 @@ Remember, the **Chat ID starts** **with a minus sign (-)** , and you would **hav
 
 ![Configure Telegram Group with FluentSupport](/images/integrations-channels/messaging-apps/managing-tickets-using-telegram/configure-telegram-group-with-fluentsupport-1-scaled-1.webp)
 
+::: info
+For security, the **Bot Token** shows as `********` after you save. Leave the `********` in place to keep the saved value when you change other settings. To replace it, enter the new value and save. If Telegram rejects a new token, nothing is saved and your previous settings keep working.
+:::
+
 ### Webhook Security (Automatic)
 
 When you register the Telegram webhook in Fluent Support, a **secret token** is automatically generated and sent to Telegram. Telegram then includes this token in every webhook request it sends back to your site, and Fluent Support verifies it before processing any replies.

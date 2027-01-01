@@ -22,12 +22,12 @@ Use the **Date Range** picker at the top of the page to scope your statistics to
 Five cards summarise your workload for the selected range:
 
 * **Total Replies:** Replies you sent.
-* **New Tickets:** Tickets that came to you in the range.
+* **New Tickets:** Your tickets created in the range that still have the **New** status.
 * **Closed Tickets:** Tickets you resolved.
 * **Responses:** Your total response count.
-* **Open Tickets:** Tickets currently assigned to you that are still open.
+* **Open Tickets:** Your tickets created in the range that are still open.
 
-Click the **New**, **Closed** and **Open** counts to open the matching tickets.
+Click the **New**, **Closed** and **Open** counts to open your tickets with that status. The list is not limited to the date range, so it can show more tickets than the card.
 
 ## My Statistics
 
@@ -40,13 +40,13 @@ A chart visualising your activity over time. Use the tabs in the top right of th
 
 The panel on the right tracks your efficiency metrics:
 
-* **Interactions:** Distinct tickets you touched — one ticket counts once, however many replies you sent to it.
+* **Interactions:** Different tickets you replied to in the date range. A ticket counts once, however many replies you sent to it.
 * **Waiting Tickets:** How many of your tickets are currently waiting on your reply. Click the count to open those tickets.
 * **Average Waiting:** How long the average waiting customer has been waiting on you.
 * **Max Waiting:** The longest any single customer has been waiting on you.
 
 > [!NOTE]
-> The **My Performance** panel reflects your queue as it stands right now. The quick stats and the chart above it are scoped to your selected date range.
+> The three waiting numbers show your queue as it stands right now, whatever date range you pick. **Interactions**, the quick stats and the chart follow the selected date range.
 
 > [!TIP]
 > Personal Reports has no Live / Snapshot selector — it is always live. If you need to compare your numbers against an earlier point in time, set the date range to the earlier period instead.

@@ -33,6 +33,16 @@ In the pop-up window, you will need to fill in the following details:
 
 ![Configuring basic information and setting permissions for a new agent](/images/setup-configuration/agents-permissions/adding-support-staff-agents/add-new-support-staff-3.webp)
 
+### Agent Profile Picture
+
+You can change an agent's picture from the **Support Staff** list.
+
+1. Click the **camera icon** on the agent's picture.
+2. Choose **Upload a Custom Picture** and select an image.
+3. To go back to the agent's Gravatar later, open the same menu and choose **Reset To Default Gravatar**.
+
+Agents with the **Manage Overall Settings** permission can change anyone's picture. Other agents who can open the **Support Staff** list can change only their own.
+
 ### Agent Signature
 
 You can give each agent a custom sign-off, such as their name, role, and company logo, for the emails your customers get when that agent replies. Scroll to the **Agent Signature** section at the bottom of the agent configuration window and check the box labeled **Enable signature for this agent**.
